@@ -3,12 +3,12 @@ import { initializeApp }    from 'https://www.gstatic.com/firebasejs/10.12.0/fir
 import { getAuth, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js';
 
 const firebaseConfig = {
-    apiKey:            "AIzaSyDGsJMISQ-CR4GVz0vw-0RtX8R8IWxKZf0",
-    authDomain:        "goldalzuhrani.firebaseapp.com",
-    projectId:         "goldalzuhrani",
-    storageBucket:     "goldalzuhrani.firebasestorage.app",
-    messagingSenderId: "198507308638",
-    appId:             "1:198507308638:web:8d0a0af6fc85055bcdb6cf"
+    apiKey:            "AIzaSyCDjlhmYfvHbl80uYJzrdI3hvDXTU4fvKU",
+    authDomain:        "zuhrani-37d87.firebaseapp.com",
+    projectId:         "zuhrani-37d87",
+    storageBucket:     "zuhrani-37d87.firebasestorage.app",
+    messagingSenderId: "984909230161",
+    appId:             "1:984909230161:web:1e6351867dc785c0b74870"
 };
 
 const app  = initializeApp(firebaseConfig);
