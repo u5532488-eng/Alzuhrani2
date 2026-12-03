@@ -2845,9 +2845,6 @@ window.requireAuth = function() {
                     return;
                 }
 
-                // تحقق من تسجيل الدخول قبل الانتقال للدفع
-                const authed = await window.requireAuth();
-                if (!authed) return;
 
                 const _card  = document.querySelector(`.buy-btn[data-product-id="${productId}"]`);
                 const _name  = _card ? (_card.getAttribute('data-product-name') || 'سبيكة ذهب') : 'سبيكة ذهب';
@@ -2911,9 +2908,6 @@ window.requireAuth = function() {
                 return;
             }
 
-            // تحقق من تسجيل الدخول قبل الانتقال للدفع
-            const authed = await window.requireAuth();
-            if (!authed) return;
 
             this.disabled = true;
             const original = this.innerHTML;
