@@ -1,0 +1,3325 @@
+    <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>مؤسسة محمد زائد علي الزهراني للذهب</title>
+
+    <!-- OG -->
+    <meta property="og:title" content="مؤسسة محمد زائد علي الزهراني للذهب">
+    <meta property="og:image" content="sdsd.jpg">
+    <meta property="og:url" content="index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_AR">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="مؤسسة محمد زائد علي الزهراني للذهب">
+    <meta name="twitter:image" content="sdsd.jpg">
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+    
+
+    <style>
+        :root{
+            --gold:#D4AF37;
+            --gold2:#B7892C;
+            --gold3:#F3D77A;
+
+            --ink:#0E0F12;
+            --muted:#6B6F77;
+            --line:rgba(15,18,22,.10);
+
+            --bg:#FFFDF8;
+            --surface:#FFFFFF;
+            --soft:#FAF6EC;
+            --soft2:#F3EEE1;
+
+            --shadow: 0 18px 55px rgba(15,18,22,.10);
+            --shadow2: 0 10px 25px rgba(15,18,22,.08);
+
+            --grad: linear-gradient(135deg, var(--gold3) 0%, var(--gold) 45%, var(--gold2) 100%);
+            --gradSoft: linear-gradient(180deg, rgba(212,175,55,.14), rgba(212,175,55,0));
+
+            --radius: 18px;
+            --radius2: 24px;
+
+            --ok:#22C55E;
+            --warn:#F59E0B;
+            --bad:#EF4444;
+        }
+
+        *{box-sizing:border-box;margin:0;padding:0}
+        html,body{
+            font-family:'Tajawal',sans-serif;
+            background:
+                radial-gradient(700px 280px at 80% -40px, rgba(212,175,55,.18), transparent 60%),
+                radial-gradient(650px 260px at 10% 0px, rgba(183,137,44,.12), transparent 60%),
+                linear-gradient(180deg, var(--bg) 0%, #FFFFFF 50%, var(--bg) 100%);
+            color:var(--ink);
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+            overflow-x:hidden;
+        }
+
+        .app-shell{
+            max-width: 560px;
+            margin: 0 auto;
+            min-height: 100vh;
+            position: relative;
+            padding-bottom: 92px;
+        }
+
+        .appbar{
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: calc(12px + env(safe-area-inset-top)) 14px 12px;
+            background: rgba(255,255,255,.72);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .appbar-row{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap: 12px;
+        }
+
+        .brand{
+            display:flex;
+            align-items:center;
+            gap: 12px;
+            min-width:0;
+        }
+
+        .brand-logo{
+            width: 44px;
+            height: 44px;
+            border-radius: 16px;
+            background: var(--soft);
+            border: 1px solid rgba(212,175,55,.22);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            box-shadow: var(--shadow2);
+            overflow:hidden;
+        }
+        .brand-logo img{
+            width: 85%;
+            height: 85%;
+            object-fit: contain;
+            filter: drop-shadow(0 6px 12px rgba(15,18,22,.12));
+        }
+
+        .brand-txt{
+            min-width:0;
+            display:flex;
+            flex-direction:column;
+            gap: 2px;
+        }
+        .brand-name{
+            font-weight: 900;
+            font-size: 16px;
+            letter-spacing:.2px;
+            white-space:nowrap;
+            overflow:hidden;
+            text-overflow:ellipsis;
+        }
+        .brand-sub{
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--muted);
+            white-space:nowrap;
+            overflow:hidden;
+            text-overflow:ellipsis;
+        }
+
+        .actions{
+            display:flex;
+            align-items:center;
+            gap: 10px;
+        }
+        .icon-btn{
+            width: 44px;
+            height: 44px;
+            border-radius: 16px;
+            border: 1px solid var(--line);
+            background: rgba(250,246,236,.9);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color: var(--ink);
+            cursor:pointer;
+            box-shadow: 0 8px 18px rgba(15,18,22,.06);
+            transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+            position: relative;
+        }
+        .icon-btn:hover{ transform: translateY(-1px); border-color: rgba(212,175,55,.35); box-shadow: 0 14px 28px rgba(15,18,22,.10); }
+        .icon-btn i{ font-size: 18px; }
+
+        .hero{
+            margin: 12px 14px 10px;
+            border-radius: var(--radius2);
+            overflow:hidden;
+            border: 1px solid rgba(212,175,55,.18);
+            box-shadow: var(--shadow);
+            background:
+                radial-gradient(520px 220px at 80% 20%, rgba(212,175,55,.20), transparent 60%),
+                linear-gradient(135deg, #FFFFFF 0%, var(--soft) 55%, #FFFFFF 100%);
+            position: relative;
+        }
+
+        .hero-media{
+            height: 210px;
+            position: relative;
+            background: var(--soft2);
+        }
+        .hero-media video,
+        .hero-media img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            filter: saturate(1.02) contrast(1.03);
+            display:block;
+        }
+        .hero-shade{ position:absolute; inset:0; }
+
+        .search-wrap{
+            margin: 10px 14px 0;
+            display:flex;
+            gap: 10px;
+        }
+        .search{
+            flex:1;
+            display:flex;
+            align-items:center;
+            gap: 10px;
+            padding: 12px 12px;
+            border-radius: 18px;
+            background: rgba(255,255,255,.92);
+            border: 1px solid var(--line);
+            box-shadow: 0 10px 22px rgba(15,18,22,.06);
+        }
+        .search i{ color: var(--gold2); }
+        .search input{
+            border:0; outline:0;
+            width:100%;
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--ink);
+            background: transparent;
+        }
+        .filter-btn{
+            width: 46px;
+            height: 46px;
+            border-radius: 18px;
+            border: 1px solid rgba(212,175,55,.22);
+            background: var(--grad);
+            color: #2A2008;
+            box-shadow: 0 14px 28px rgba(212,175,55,.18);
+            cursor:pointer;
+            transition: transform .18s ease, box-shadow .18s ease;
+        }
+        .filter-btn:hover{ transform: translateY(-1px); box-shadow: 0 18px 34px rgba(212,175,55,.24); }
+
+        .section{ margin: 18px 14px 0; }
+        .section-head{
+            display:flex;
+            align-items:flex-end;
+            justify-content:space-between;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        .section-title{ font-size: 16px; font-weight: 900; }
+
+        /* ================================
+           ✅✅✅ سلايدر السبائك RTL
+        ================================= */
+        .products-grid{
+            --gap: 12px;
+            display:flex;
+            gap: var(--gap);
+            overflow-x:auto;
+            overflow-y: visible;
+            padding-bottom: 8px;
+
+            direction: rtl;
+
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+
+            padding-inline: 2px;
+            overscroll-behavior-x: contain;
+        }
+        .products-grid::-webkit-scrollbar{ height:6px; }
+        .products-grid::-webkit-scrollbar-thumb{ background: rgba(212,175,55,.45); border-radius: 10px; }
+
+        .product-card{
+            flex: 0 0 calc((100% - var(--gap)) / 2);
+            scroll-snap-align: start;
+            scroll-snap-stop: always;
+
+            direction: rtl;
+
+            background: rgba(255,255,255,.92);
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            box-shadow: 0 14px 32px rgba(15,18,22,.08);
+            overflow:hidden;
+            position: relative;
+            transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+        }
+        .product-card:hover{
+            transform: translateY(-2px);
+            border-color: rgba(212,175,55,.22);
+            box-shadow: 0 18px 44px rgba(15,18,22,.10);
+        }
+
+        .tag-new{
+            position:absolute;
+            top: 10px;
+            right: 10px;
+            z-index: 2;
+            padding: 7px 10px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 900;
+            color:#2A2008;
+            background: rgba(212,175,55,.18);
+            border: 1px solid rgba(212,175,55,.25);
+            backdrop-filter: blur(10px);
+        }
+
+        .wish-mini{
+            position:absolute;
+            top: 10px;
+            left: 10px;
+            z-index: 2;
+            width: 36px;
+            height: 36px;
+            border-radius: 14px;
+            background: rgba(255,255,255,.85);
+            border: 1px solid var(--line);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            cursor:pointer;
+            transition: transform .18s ease, border-color .18s ease;
+        }
+        .wish-mini:hover{ transform: scale(1.03); border-color: rgba(212,175,55,.25); }
+        .wish-mini i{ font-size: 16px; color: #B1B3B8; }
+        .wish-mini.active i{ color: var(--gold2); }
+
+        .p-media{
+            height: 118px;
+            background:
+                radial-gradient(260px 120px at 50% 30%, rgba(212,175,55,.16), transparent 62%),
+                linear-gradient(180deg, var(--soft) 0%, rgba(255,255,255,1) 100%);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            padding: 10px;
+        }
+        .p-media img{
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            filter: drop-shadow(0 10px 18px rgba(15,18,22,.10));
+        }
+
+        .p-body{ padding: 10px 10px 12px; }
+        .p-name{
+            font-size: 13px;
+            font-weight: 900;
+            line-height: 1.4;
+            height: 36px;
+            overflow:hidden;
+            display:-webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+        }
+        .p-name--hidden{ display:none !important; }
+        .p-price{
+            margin-top: 8px;
+            font-size: 15px;
+            font-weight: 900;
+            color: #2A2008;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap: 8px;
+        }
+        .p-price .hint{
+            font-size: 11px;
+            font-weight: 900;
+            color: var(--muted);
+        }
+
+        .p-actions{
+            margin-top: 10px;
+            display:flex;
+            gap: 8px;
+        }
+        .btn-buy{
+            flex:1;
+            border:0;
+            cursor:pointer;
+            padding: 11px 10px;
+            border-radius: 16px;
+            background: var(--grad);
+            color:#2A2008;
+            font-weight: 900;
+            font-size: 13px;
+            box-shadow: 0 14px 28px rgba(212,175,55,.18);
+            transition: transform .18s ease, box-shadow .18s ease;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap: 8px;
+        }
+        .btn-buy:hover{ transform: translateY(-1px); box-shadow: 0 18px 34px rgba(212,175,55,.24); }
+
+        .btn-buy.unavailable-btn,
+        .btn-buy.unavailable-btn:hover,
+        .bar-pack-buy.unavailable-btn,
+        .bar-pack-buy.unavailable-btn:hover{
+            cursor: not-allowed !important;
+            pointer-events: none;
+            color: #8A5A12;
+            background:
+                linear-gradient(135deg, rgba(255,255,255,.92), rgba(250,246,236,.78)),
+                repeating-linear-gradient(-45deg, rgba(212,175,55,.18) 0 8px, rgba(183,137,44,.10) 8px 16px);
+            border: 1px solid rgba(183,137,44,.24);
+            box-shadow: inset 0 0 0 1px rgba(255,255,255,.70), 0 12px 24px rgba(15,18,22,.07);
+            transform: none;
+            opacity: .92;
+        }
+        .btn-buy.unavailable-btn i,
+        .bar-pack-buy.unavailable-btn i{
+            color: var(--bad);
+        }
+
+        .btn-ghost{
+            width: 44px;
+            border: 1px solid var(--line);
+            background: rgba(250,246,236,.95);
+            border-radius: 16px;
+            cursor:pointer;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color: var(--ink);
+            transition: transform .18s ease, border-color .18s ease;
+        }
+        .btn-ghost:hover{ transform: translateY(-1px); border-color: rgba(212,175,55,.25); }
+
+        /* ✅✅ سداد: تصغير الكلام وإزالة المساحة الفاضية */
+        .sdad-box{
+            margin-top: 8px;
+            padding: 8px;
+            border-radius: 16px;
+            background: rgba(212,175,55,.08);
+            border: 1px solid rgba(212,175,55,.18);
+        }
+        .sdad-top{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+        .sdad-top span{
+            font-size: 11px;
+            font-weight: 900;
+            color:#2A2008;
+            line-height: 1.35;
+        }
+        .sdad-top i{ color: var(--gold2); }
+        .sdad-input{
+            width: 100%;
+            padding: 10px 10px;
+            border-radius: 14px;
+            border: 1px solid rgba(15,18,22,.10);
+            background: rgba(255,255,255,.9);
+            outline: none;
+            font-weight: 900;
+            font-size: 13px;
+            color: var(--ink);
+        }
+        .sdad-input:focus{
+            border-color: rgba(212,175,55,.45);
+            box-shadow: 0 0 0 4px rgba(212,175,55,.14);
+        }
+
+        /* ✅✅✅ (جديد) سيكشن شراء سريع للسبائك - نفس شكل الصورة */
+        .bar-pack-card{
+            background: rgba(255,255,255,.92);
+            border: 1px solid var(--line);
+            border-radius: 24px;
+            box-shadow: 0 14px 32px rgba(15,18,22,.08);
+            padding: 14px;
+            overflow:hidden;
+            position: relative;
+        }
+        .bar-pack-grid{
+            display:flex;
+            flex-direction:column;
+            gap: 10px;
+        }
+        .bar-pack-label{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap: 10px;
+            color: var(--muted);
+            font-weight: 900;
+            font-size: 13px;
+        }
+        .bar-pack-select{
+            width: 100%;
+            padding: 12px 12px;
+            border-radius: 18px;
+            border: 1px solid rgba(15,18,22,.10);
+            background: rgba(250,246,236,.75);
+            outline: none;
+            font-weight: 900;
+            color: var(--ink);
+        }
+        .bar-pack-select:focus{
+            border-color: rgba(212,175,55,.45);
+            box-shadow: 0 0 0 4px rgba(212,175,55,.14);
+        }
+        .bar-pack-sep{
+            height:1px;
+            background: var(--line);
+            margin: 6px 0;
+        }
+        .bar-pack-price-row{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap: 10px;
+        }
+        .bar-pack-price-row .price{
+            font-weight: 900;
+            font-size: 18px;
+            color: #2A2008;
+        }
+        .bar-pack-price-row .cap{
+            font-weight: 900;
+            color: var(--muted);
+            font-size: 13px;
+        }
+        .bar-pack-buy{
+            border:0;
+            cursor:pointer;
+            padding: 12px 12px;
+            border-radius: 18px;
+            background: var(--grad);
+            color:#2A2008;
+            font-weight: 900;
+            box-shadow: 0 14px 28px rgba(212,175,55,.18);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap: 10px;
+            transition: transform .18s ease, box-shadow .18s ease;
+        }
+        .bar-pack-buy:hover{ transform: translateY(-1px); box-shadow: 0 18px 34px rgba(212,175,55,.24); }
+        .bar-pack-buy:disabled{
+            opacity:.85;
+            cursor:not-allowed;
+        }
+        .bar-pack-hint{
+            font-size: 12px;
+            color: var(--muted);
+            font-weight: 800;
+            line-height: 1.6;
+        }
+
+        /* ✅ Reviews */
+        .reviews-row{
+            display:flex;
+            gap: 12px;
+            overflow:auto;
+            padding-bottom: 6px;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+        }
+        .reviews-row::-webkit-scrollbar{ height:6px; }
+        .reviews-row::-webkit-scrollbar-thumb{ background: rgba(212,175,55,.45); border-radius: 10px; }
+        .review{
+            flex: 0 0 auto;
+            width: 82%;
+            max-width: 420px;
+            background: rgba(255,255,255,.92);
+            border: 1px solid var(--line);
+            border-radius: 24px;
+            box-shadow: 0 14px 32px rgba(15,18,22,.08);
+            padding: 14px;
+            scroll-snap-align: start;
+        }
+        .r-head{
+            display:flex;
+            align-items:center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .avatar{
+            width: 44px;
+            height: 44px;
+            border-radius: 16px;
+            background: var(--grad);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-weight: 900;
+            color:#2A2008;
+            box-shadow: 0 12px 24px rgba(212,175,55,.18);
+        }
+        .r-name{ font-weight: 900; font-size: 14px; }
+        .stars{ font-size: 13px; color: var(--gold2); font-weight: 900; }
+        .r-text{ margin-top: 8px; color: var(--muted); font-weight: 800; line-height: 1.65; font-size: 13px; }
+
+        .card{
+            background: rgba(255,255,255,.92);
+            border: 1px solid var(--line);
+            border-radius: 24px;
+            box-shadow: 0 14px 32px rgba(15,18,22,.08);
+            padding: 14px;
+        }
+        .form-col{ display:flex; flex-direction:column; gap: 10px; margin-top: 10px; }
+        .field, .select{
+            width: 100%;
+            padding: 12px 12px;
+            border-radius: 18px;
+            border: 1px solid rgba(15,18,22,.10);
+            background: rgba(250,246,236,.75);
+            outline: none;
+            font-weight: 900;
+            color: var(--ink);
+        }
+        .field:focus, .select:focus{
+            border-color: rgba(212,175,55,.45);
+            box-shadow: 0 0 0 4px rgba(212,175,55,.14);
+        }
+        .btn-primary{
+            border:0;
+            cursor:pointer;
+            padding: 12px 12px;
+            border-radius: 18px;
+            background: var(--grad);
+            color:#2A2008;
+            font-weight: 900;
+            box-shadow: 0 14px 28px rgba(212,175,55,.18);
+        }
+
+        .pay-grid{
+            display:grid;
+            grid-template-columns: repeat(4, minmax(0,1fr));
+            gap: 10px;
+        }
+        .pay{
+            height: 46px;
+            border-radius: 18px;
+            background: rgba(255,255,255,.92);
+            border: 1px solid var(--line);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            padding: 8px;
+            box-shadow: 0 10px 22px rgba(15,18,22,.05);
+        }
+        .pay img{ max-width: 100%; max-height: 100%; object-fit: contain; }
+
+        .bottom-nav{
+            position: fixed;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: calc(10px + env(safe-area-inset-bottom));
+            width: min(calc(100% - 18px), 560px);
+            height: 70px;
+            border-radius: 999px;
+            background: rgba(255,255,255,.82);
+            backdrop-filter: blur(18px);
+            border: 1px solid rgba(15,18,22,.10);
+            box-shadow: 0 18px 45px rgba(15,18,22,.14);
+            z-index: 1200;
+            padding: 8px;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap: 8px;
+        }
+        .nav-item{
+            flex:1;
+            height: 54px;
+            border-radius: 999px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap: 10px;
+            text-decoration:none;
+            font-weight: 900;
+            color: var(--muted);
+            border: 1px solid transparent;
+            transition: transform .18s ease, background .18s ease, color .18s ease, border-color .18s ease;
+        }
+        .nav-item i{ font-size: 18px; }
+        .nav-item.active{
+            color:#2A2008;
+            background: rgba(212,175,55,.16);
+            border-color: rgba(212,175,55,.22);
+        }
+        .nav-item:hover{ transform: translateY(-1px); }
+
+        .sheet-backdrop{
+            position: fixed;
+            inset: 0;
+            background: rgba(15,18,22,.45);
+            opacity: 0;
+            visibility: hidden;
+            transition: .25s ease;
+            z-index: 1500;
+        }
+        .sheet-backdrop.active{ opacity: 1; visibility: visible; }
+
+        .sheet{
+            position: fixed;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: -100%;
+            width: min(calc(100% - 18px), 560px);
+            max-height: 80vh;
+            background: rgba(255,255,255,.94);
+            border: 1px solid rgba(15,18,22,.10);
+            border-radius: 28px 28px 22px 22px;
+            box-shadow: 0 22px 60px rgba(15,18,22,.22);
+            z-index: 1600;
+            transition: bottom .35s cubic-bezier(.2,.9,.2,1);
+            overflow:hidden;
+            display:flex;
+            flex-direction:column;
+        }
+        .sheet.active{ bottom: calc(10px + env(safe-area-inset-bottom)); }
+
+        .sheet-head{
+            padding: 14px 14px 10px;
+            border-bottom: 1px solid var(--line);
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap: 10px;
+        }
+        .sheet-title{
+            display:flex;
+            align-items:center;
+            gap: 10px;
+            font-weight: 900;
+            color: var(--ink);
+        }
+        .handle{
+            width: 44px;
+            height: 5px;
+            border-radius: 99px;
+            background: rgba(15,18,22,.12);
+            margin: 0 auto 6px;
+        }
+        .sheet-close{
+            width: 42px;
+            height: 42px;
+            border-radius: 16px;
+            border: 1px solid var(--line);
+            background: rgba(250,246,236,.85);
+            cursor:pointer;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        }
+
+        .sheet-body{ padding: 10px 12px 14px; overflow:auto; }
+        .sheet-list{ display:flex; flex-direction:column; gap: 10px; }
+        .sheet-row{
+            display:flex;
+            align-items:center;
+            gap: 10px;
+            padding: 10px;
+            border-radius: 20px;
+            background: rgba(250,246,236,.70);
+            border: 1px solid rgba(15,18,22,.08);
+            cursor:pointer;
+            transition: transform .18s ease, border-color .18s ease, background .18s ease;
+        }
+        .sheet-row:hover{
+            transform: translateY(-1px);
+            border-color: rgba(212,175,55,.22);
+            background: rgba(212,175,55,.10);
+        }
+        .sheet-thumb{
+            width: 52px;
+            height: 52px;
+            border-radius: 18px;
+            background: rgba(255,255,255,.9);
+            border: 1px solid rgba(15,18,22,.08);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            padding: 7px;
+        }
+        .sheet-thumb img{ width:100%; height:100%; object-fit: contain; }
+        .sheet-info{ flex:1; min-width:0; }
+        .sheet-name{
+            font-weight: 900;
+            font-size: 13px;
+            white-space:nowrap;
+            overflow:hidden;
+            text-overflow:ellipsis;
+        }
+        .sheet-price{
+            margin-top: 4px;
+            font-weight: 900;
+            color: #2A2008;
+            font-size: 13px;
+        }
+
+        .footer{
+            margin: 18px 14px 0;
+            padding: 16px 14px 18px;
+            border-radius: 28px;
+            background: rgba(255,255,255,.92);
+            border: 1px solid var(--line);
+            box-shadow: var(--shadow2);
+        }
+        .footer h3{ font-size: 14px; font-weight: 900; margin-bottom: 10px; }
+        .footer .muted{
+            color: var(--muted);
+            font-weight: 800;
+            line-height: 1.7;
+            font-size: 13px;
+        }
+        .footer-grid{
+            display:grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        /* =========================================================
+           ✅✅✅ تعديل احترافي لأيقونات/روابط "روابط سريعة" (المطلوب)
+           - نفس اللوجو/ألوان الصفحة
+           - أيقونة داخل كبسولة + سهم/لمعة + Hover/Active
+           - ظبط المسافات والارتفاع وتوحيد الشكل
+        ========================================================= */
+        .quick{
+            display:grid;
+            grid-template-columns: repeat(2, minmax(0,1fr));
+            gap: 10px;
+            list-style:none;
+            margin-top: 10px;
+        }
+        .quick a{
+            position: relative;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap: 10px;
+            padding: 12px 12px;
+            border-radius: 18px;
+            text-decoration:none;
+            font-weight: 900;
+            color: var(--ink);
+            background:
+                radial-gradient(280px 120px at 70% 0%, rgba(212,175,55,.18), transparent 60%),
+                linear-gradient(180deg, rgba(255,255,255,.92), rgba(250,246,236,.86));
+            border: 1px solid rgba(15,18,22,.08);
+            box-shadow: 0 12px 24px rgba(15,18,22,.06);
+            transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, background .18s ease;
+            overflow:hidden;
+            min-height: 54px;
+        }
+        .quick a::after{
+            content:'';
+            position:absolute;
+            inset:-40% -20%;
+            background: linear-gradient(120deg, transparent 35%, rgba(212,175,55,.22) 50%, transparent 65%);
+            transform: translateX(-60%) rotate(10deg);
+            transition: transform .65s ease;
+            pointer-events:none;
+        }
+        .quick a:hover::after{
+            transform: translateX(45%) rotate(10deg);
+        }
+        .quick a:hover{
+            transform: translateY(-1px);
+            border-color: rgba(212,175,55,.26);
+            box-shadow: 0 18px 34px rgba(15,18,22,.10);
+            background:
+                radial-gradient(300px 140px at 75% 0%, rgba(212,175,55,.22), transparent 62%),
+                linear-gradient(180deg, rgba(255,255,255,.96), rgba(250,246,236,.88));
+        }
+        .quick a:active{
+            transform: translateY(0px) scale(.99);
+        }
+
+        .quick .q-left{
+            display:flex;
+            align-items:center;
+            gap: 10px;
+            min-width:0;
+        }
+        .quick .q-ico{
+            width: 38px;
+            height: 38px;
+            border-radius: 14px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            background: rgba(212,175,55,.14);
+            border: 1px solid rgba(212,175,55,.22);
+            box-shadow: 0 10px 18px rgba(212,175,55,.10);
+            flex: 0 0 auto;
+        }
+        .quick .q-ico i{
+            color: var(--gold2);
+            font-size: 16px;
+        }
+        .quick .q-txt{
+            display:flex;
+            flex-direction:column;
+            gap: 2px;
+            min-width:0;
+        }
+        .quick .q-title{
+            font-size: 13px;
+            white-space:nowrap;
+            overflow:hidden;
+            text-overflow:ellipsis;
+        }
+        .quick .q-sub{
+            font-size: 11px;
+            font-weight: 800;
+            color: var(--muted);
+            white-space:nowrap;
+            overflow:hidden;
+            text-overflow:ellipsis;
+        }
+
+        .quick .q-arrow{
+            width: 30px;
+            height: 30px;
+            border-radius: 12px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            background: rgba(255,255,255,.78);
+            border: 1px solid rgba(15,18,22,.08);
+            color: var(--gold2);
+            flex: 0 0 auto;
+            transition: transform .18s ease, border-color .18s ease;
+        }
+        .quick a:hover .q-arrow{
+            transform: translateX(-2px);
+            border-color: rgba(212,175,55,.20);
+        }
+
+        /* نسخة موبايل: 1 عمود عند الشاشات الصغيرة جدًا */
+        @media (max-width: 360px){
+            .quick{ grid-template-columns: 1fr; }
+        }
+
+        .wa-stack{ display:flex; flex-direction:column; gap: 10px; margin-top: 10px; }
+        .wa-item{
+            display:flex; align-items:center; gap: 10px;
+            text-decoration:none; color: var(--ink);
+            padding: 10px 12px;
+            border-radius: 18px;
+            background: rgba(250,246,236,.85);
+            border: 1px solid rgba(15,18,22,.08);
+        }
+        .wa-icon{
+            width: 42px; height: 42px;
+            border-radius: 16px;
+            display:flex; align-items:center; justify-content:center;
+            background: rgba(37,211,102,.12);
+            border: 1px solid rgba(37,211,102,.18);
+            color:#25D366;
+            font-size: 20px;
+            flex: 0 0 auto;
+        }
+        .wa-number{ font-weight: 900; }
+
+        .wa-channel-item{
+            position: relative;
+            background:
+                radial-gradient(280px 120px at 72% 0%, rgba(37,211,102,.20), transparent 62%),
+                linear-gradient(180deg, rgba(255,255,255,.94), rgba(236,253,245,.88));
+            border-color: rgba(37,211,102,.22);
+            box-shadow: 0 14px 30px rgba(15,18,22,.08);
+            overflow:hidden;
+        }
+        .wa-channel-item::after{
+            content:'';
+            position:absolute;
+            inset:-45% -25%;
+            background: linear-gradient(120deg, transparent 36%, rgba(37,211,102,.18) 50%, transparent 64%);
+            transform: translateX(-65%) rotate(10deg);
+            transition: transform .65s ease;
+            pointer-events:none;
+        }
+        .wa-channel-item:hover::after{ transform: translateX(48%) rotate(10deg); }
+        .wa-channel-icon{
+            background: linear-gradient(135deg, rgba(37,211,102,.18), rgba(18,140,126,.12));
+            border-color: rgba(37,211,102,.25);
+            color:#25D366;
+        }
+        .wa-channel-title{
+            font-weight: 1000;
+            color:#0E0F12;
+        }
+        .wa-channel-sub{
+            font-size:12px;
+            color:var(--muted);
+            font-weight:900;
+            margin-top:2px;
+        }
+        .wa-channel-badge{
+            margin-right:auto;
+            width: 34px;
+            height: 34px;
+            border-radius: 14px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            background: rgba(255,255,255,.78);
+            border: 1px solid rgba(37,211,102,.20);
+            color:#128C7E;
+            flex:0 0 auto;
+            position:relative;
+            z-index:1;
+        }
+        .copyright{
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px solid var(--line);
+            text-align:center;
+            color: var(--muted);
+            font-weight: 800;
+            font-size: 12px;
+        }
+
+        .alert-message {
+            position: fixed;
+            top: calc(12px + env(safe-area-inset-top));
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 12px 14px;
+            border-radius: 18px;
+            z-index: 3000;
+            font-weight: 900;
+            box-shadow: 0 22px 55px rgba(15,18,22,.18);
+            border: 1px solid rgba(255,255,255,.55);
+            background: rgba(255,255,255,.92);
+            backdrop-filter: blur(14px);
+            min-width: min(92vw, 520px);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap: 10px;
+        }
+
+        .no-products{
+            flex: 0 0 100%;
+            text-align:center;
+            padding: 24px 12px;
+            color: var(--muted);
+            font-weight: 900;
+            background: rgba(255,255,255,.92);
+            border: 1px solid var(--line);
+            border-radius: 24px;
+            box-shadow: var(--shadow2);
+            scroll-snap-align: start;
+            direction: rtl;
+        }
+
+        @media (min-width: 720px){
+            .product-card{ flex-basis: calc((100% - (var(--gap) * 2)) / 3); }
+            .hero-media{ height: 240px; }
+            .review{ width: 60%; }
+        }
+        @media (min-width: 980px){
+            .product-card{ flex-basis: calc((100% - (var(--gap) * 3)) / 4); }
+        }
+        /* ================================
+   ✅ التوثيق والضريبة (Footer Card)
+================================ */
+.tax-card{ margin-top: 12px; }
+
+.card.fade-in{
+  position: relative;
+  overflow: hidden;
+  animation: fadeUp .55s ease both;
+}
+@keyframes fadeUp{
+  from{ opacity:0; transform: translateY(10px); }
+  to{ opacity:1; transform: translateY(0); }
+}
+
+.card-inner{ display:flex; flex-direction:column; gap: 12px; }
+
+.mini{
+  font-size: 11px;
+  font-weight: 900;
+  color: var(--muted);
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(15,18,22,.08);
+  background: rgba(250,246,236,.75);
+}
+
+.mini-card{
+  background:
+    radial-gradient(320px 140px at 70% 0%, rgba(212,175,55,.16), transparent 62%),
+    linear-gradient(180deg, rgba(255,255,255,.92), rgba(250,246,236,.86));
+  border: 1px solid rgba(15,18,22,.08);
+  border-radius: 22px;
+  padding: 12px;
+  box-shadow: 0 10px 22px rgba(15,18,22,.06);
+}
+
+.tax{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 12px;
+}
+.tax a{ display:inline-flex; align-items:center; justify-content:center; }
+
+.vat{
+  width: 54px;
+  height: 54px;
+  border-radius: 18px;
+  object-fit: contain;
+  background: rgba(255,255,255,.9);
+  border: 1px solid rgba(212,175,55,.20);
+  box-shadow: 0 10px 18px rgba(212,175,55,.10);
+  padding: 8px;
+}
+
+.tax > div{
+  flex: 1;
+  min-width: 0;
+  font-weight: 900;
+  color: var(--ink);
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+.footer-info{
+  display:flex;
+  align-items:center;
+  gap: 12px;
+}
+.footer-info a{ display:inline-flex; align-items:center; justify-content:center; }
+.footer-info img{
+  width: 54px;
+  height: 54px;
+  border-radius: 18px;
+  object-fit: contain;
+  background: rgba(255,255,255,.9);
+  border: 1px solid rgba(212,175,55,.20);
+  box-shadow: 0 10px 18px rgba(212,175,55,.10);
+  padding: 8px;
+}
+
+.footer-info div{
+  font-weight: 900;
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+/* موبايل صغير جداً */
+@media (max-width: 360px){
+  .vat, .footer-info img{ width: 50px; height: 50px; border-radius: 16px; }
+  .tax > div, .footer-info div{ font-size: 12.5px; }
+}
+
+        /* =========================================================
+           ✅✅✅ كارت طلب السداد بعد الهيرو مباشرة
+        ========================================================= */
+        .sdad-hero-notice{
+            margin: 10px 14px 0;
+            position: relative;
+            z-index: 2;
+        }
+        .sdad-premium-card{
+            position: relative;
+            overflow: hidden;
+            border-radius: 26px;
+            padding: 14px;
+            background:
+                radial-gradient(360px 160px at 12% 0%, rgba(243,215,122,.40), transparent 58%),
+                radial-gradient(320px 160px at 92% 16%, rgba(212,175,55,.34), transparent 62%),
+                linear-gradient(135deg, rgba(255,255,255,.96) 0%, rgba(250,246,236,.94) 50%, rgba(255,255,255,.96) 100%);
+            border: 1px solid rgba(212,175,55,.28);
+            box-shadow:
+                0 20px 55px rgba(15,18,22,.13),
+                inset 0 0 0 1px rgba(255,255,255,.70);
+            animation: sdadCardEnter .58s cubic-bezier(.2,.9,.2,1) both, sdadFloat 4.5s ease-in-out infinite;
+        }
+        .sdad-premium-card::before{
+            content:'';
+            position:absolute;
+            inset:-70% -35%;
+            background:
+                linear-gradient(115deg, transparent 36%, rgba(255,255,255,.70) 48%, rgba(243,215,122,.32) 52%, transparent 64%);
+            transform: translateX(-52%) rotate(10deg);
+            animation: sdadShine 3.2s ease-in-out infinite;
+            pointer-events:none;
+        }
+        .sdad-premium-card::after{
+            content:'';
+            position:absolute;
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            left: -70px;
+            bottom: -90px;
+            background: radial-gradient(circle, rgba(212,175,55,.18), transparent 68%);
+            animation: sdadOrb 5s ease-in-out infinite;
+            pointer-events:none;
+        }
+        @keyframes sdadCardEnter{
+            from{ opacity:0; transform: translateY(14px) scale(.985); }
+            to{ opacity:1; transform: translateY(0) scale(1); }
+        }
+        @keyframes sdadFloat{
+            0%,100%{ transform: translateY(0); }
+            50%{ transform: translateY(-3px); }
+        }
+        @keyframes sdadShine{
+            0%{ transform: translateX(-62%) rotate(10deg); opacity:0; }
+            18%{ opacity:1; }
+            52%{ transform: translateX(62%) rotate(10deg); opacity:.75; }
+            100%{ transform: translateX(62%) rotate(10deg); opacity:0; }
+        }
+        @keyframes sdadOrb{
+            0%,100%{ transform: scale(1); opacity:.75; }
+            50%{ transform: scale(1.18); opacity:1; }
+        }
+        .sdad-card-content{
+            position: relative;
+            z-index: 1;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap: 12px;
+        }
+        .sdad-card-main{
+            min-width:0;
+            display:flex;
+            align-items:center;
+            gap: 12px;
+        }
+        .sdad-card-icon{
+            width: 54px;
+            height: 54px;
+            border-radius: 20px;
+            flex: 0 0 auto;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color:#2A2008;
+            background: var(--grad);
+            border: 1px solid rgba(183,137,44,.25);
+            box-shadow: 0 14px 28px rgba(212,175,55,.26);
+            position: relative;
+            animation: sdadIconPulse 1.9s ease-in-out infinite;
+        }
+        .sdad-card-icon i{
+            font-size: 22px;
+            position: relative;
+            z-index:1;
+        }
+        .sdad-card-icon::after{
+            content:'';
+            position:absolute;
+            inset:-6px;
+            border-radius: 24px;
+            border: 1px solid rgba(212,175,55,.42);
+            animation: sdadRing 1.9s ease-out infinite;
+        }
+        @keyframes sdadIconPulse{
+            0%,100%{ transform: scale(1) rotate(0deg); }
+            50%{ transform: scale(1.04) rotate(-2deg); }
+        }
+        @keyframes sdadRing{
+            0%{ transform: scale(.92); opacity:.75; }
+            100%{ transform: scale(1.18); opacity:0; }
+        }
+        .sdad-card-text{
+            min-width:0;
+            display:flex;
+            flex-direction:column;
+            gap: 5px;
+        }
+        .sdad-card-kicker{
+            display:inline-flex;
+            align-items:center;
+            width:max-content;
+            max-width:100%;
+            gap: 7px;
+            padding: 5px 9px;
+            border-radius: 999px;
+            background: rgba(212,175,55,.13);
+            border: 1px solid rgba(212,175,55,.20);
+            color:#6A4A08;
+            font-size: 11px;
+            font-weight: 1000;
+            white-space:nowrap;
+        }
+        .sdad-card-title{
+            font-weight: 1000;
+            color: var(--ink);
+            font-size: 15px;
+            line-height: 1.45;
+        }
+        .sdad-card-sub{
+            color: var(--muted);
+            font-size: 12px;
+            font-weight: 900;
+            line-height: 1.65;
+        }
+        .sdad-card-sub b{
+            color:#2A2008;
+            font-weight:1000;
+        }
+        .sdad-card-action{
+            flex: 0 0 auto;
+            min-width: 128px;
+            border:0;
+            text-decoration:none;
+            cursor:pointer;
+            padding: 12px 12px;
+            border-radius: 18px;
+            background:
+                radial-gradient(180px 80px at 80% 0%, rgba(243,215,122,.35), transparent 55%),
+                linear-gradient(135deg, #14110A 0%, #2A2008 52%, #0E0F12 100%);
+            color:#fff;
+            font-size: 13px;
+            font-weight: 1000;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap: 9px;
+            box-shadow: 0 16px 32px rgba(15,18,22,.22);
+            transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+            animation: sdadButtonBreath 2.2s ease-in-out infinite;
+        }
+        .sdad-card-action:hover{
+            transform: translateY(-1px);
+            box-shadow: 0 22px 42px rgba(15,18,22,.28);
+            filter: brightness(1.04);
+        }
+        .sdad-card-action:active{ transform: scale(.99); }
+        .sdad-card-action i{ color: var(--gold3); }
+        @keyframes sdadButtonBreath{
+            0%,100%{ box-shadow: 0 16px 32px rgba(15,18,22,.22); }
+            50%{ box-shadow: 0 18px 40px rgba(212,175,55,.28), 0 12px 28px rgba(15,18,22,.18); }
+        }
+        .sdad-amount-pill{
+            display:inline-flex;
+            align-items:center;
+            gap: 6px;
+            padding: 4px 8px;
+            border-radius: 999px;
+            background: rgba(255,255,255,.78);
+            border: 1px solid rgba(212,175,55,.24);
+            color:#2A2008;
+            box-shadow: 0 8px 18px rgba(15,18,22,.06);
+            white-space:nowrap;
+        }
+        @media (max-width: 430px){
+            .sdad-premium-card{ padding: 12px; border-radius: 24px; }
+            .sdad-card-content{
+                flex-direction:column;
+                align-items:stretch;
+                gap: 12px;
+            }
+            .sdad-card-main{ align-items:flex-start; }
+            .sdad-card-icon{
+                width: 50px;
+                height: 50px;
+                border-radius: 18px;
+            }
+            .sdad-card-title{ font-size: 14px; }
+            .sdad-card-sub{ font-size: 11.5px; }
+            .sdad-card-action{
+                width:100%;
+                min-width:0;
+                padding: 13px 12px;
+                border-radius: 18px;
+            }
+        }
+
+    </style>
+<!-- Firebase auth — فقط للتحقق عند الشراء، لا إعادة توجيه عند الفتح -->
+<script type="module">
+import { initializeApp }       from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
+import { getAuth, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js';
+
+const _fbApp  = initializeApp({
+    apiKey:            "AIzaSyDGsJMISQ-CR4GVz0vw-0RtX8R8IWxKZf0",
+    authDomain:        "goldalzuhrani.firebaseapp.com",
+    projectId:         "goldalzuhrani",
+    storageBucket:     "goldalzuhrani.firebasestorage.app",
+    messagingSenderId: "198507308638",
+    appId:             "1:198507308638:web:8d0a0af6fc85055bcdb6cf"
+});
+const _fbAuth = getAuth(_fbApp);
+
+// يُحفظ حالة المستخدم بعد أول تحقق
+window._zahrani_authReady = false;
+window._zahrani_user      = null;
+
+onAuthStateChanged(_fbAuth, (user) => {
+    window._zahrani_user      = user;
+    window._zahrani_authReady = true;
+});
+
+// دالة مساعدة تستخدمها أزرار الشراء — تفتح المودال إذا غير مسجل
+window.requireAuth = function() {
+    return new Promise((resolve) => {
+        const check = () => {
+            if (window._zahrani_user) { resolve(true); return; }
+            // احفظ الـ resolve لما يكمل تسجيل الدخول داخل المودال
+            window._authModalResolve = resolve;
+            document.getElementById('authModal').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        };
+        if (window._zahrani_authReady) {
+            check();
+        } else {
+            const iv = setInterval(() => {
+                if (!window._zahrani_authReady) return;
+                clearInterval(iv);
+                check();
+            }, 50);
+        }
+    });
+};
+</script>
+</head>
+
+<body>
+<div class="app-shell">
+
+    <!-- ✅ App Bar -->
+    <header class="appbar">
+        <div class="appbar-row">
+            <div class="brand">
+                <div class="brand-logo">
+                    <img src="uploads/logos.png" alt="شعار مؤسسة محمد زائد علي الزهراني للذهب">
+                </div>
+                <div class="brand-txt">
+                    <div class="brand-name">مؤسسة محمد زائد علي الزهراني للذهب</div>
+                    <div class="brand-sub">ذهب • سبائك • مجوهرات</div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button class="icon-btn" id="openSheetBtn" type="button" title="قائمة المنتجات">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <a class="icon-btn" href="auth.html" title="حسابي" style="text-decoration:none;">
+                    <i class="fas fa-user"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ✅ Hero -->
+    <section class="hero">
+        <div class="hero-media">
+            <video autoplay muted loop playsinline>
+                <source src="uploads/video.mp4" type="video/mp4">
+                <img src="header.png" alt="مؤسسة محمد زائد علي الزهراني للذهب" />
+            </video>
+            <div class="hero-shade"></div>
+        </div>
+    </section>
+
+    
+
+    <!-- ✅ Search -->
+    <div class="search-wrap">
+        <div class="search">
+            <i class="fas fa-magnifying-glass"></i>
+            <input id="productsSearch" type="text" placeholder="ابحث عن منتج… (مثال: سبيكة 10)" autocomplete="off">
+        </div>
+        <button class="filter-btn" id="scrollTopBtn" type="button" title="أعلى">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- ✅ Products -->
+    <section class="section">
+        <div class="section-head">
+            <div>
+                <div class="section-title">السبائك المتاحة</div>
+            </div>
+        </div>
+
+        <div class="products-grid" id="productsContainer">
+                            <div class="product-card" id="prod-4" data-name="سبيكة ذهب">
+
+                   
+
+                    <div class="p-media">
+                        <img
+                            src="assets/images/gold.png"
+                            alt="سبيكة ذهب"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="p-body">
+                        <div class="p-name ">
+                            سبيكة ذهب                        </div>
+
+                                                    <div class="p-price">
+                                <span>4,000 ريال</span>
+                            </div>
+                        
+                        <div class="p-actions">
+                            <button
+                                class="btn-buy buy-btn "
+                                type="button"
+                                data-product-id="4"
+                                data-is-sdad="0"
+                                data-is-unavailable="0"
+                                data-product-name="سبيكة ذهب"
+                                                            >
+                                <i class="fas fa-bolt"></i>
+                                شراء                            </button>
+
+                            <!--<button class="btn-ghost" type="button" onclick="document.getElementById('prod-4').scrollIntoView({behavior:'smooth',block:'center'});" title="عرض">-->
+                            <!--    <i class="fas fa-eye"></i>-->
+                            <!--</button>-->
+                        </div>
+                    </div>
+                </div>
+                            <div class="product-card" id="prod-5" data-name="سبيكة ذهب">
+
+                   
+
+                    <div class="p-media">
+                        <img
+                            src="assets/images/gold.png"
+                            alt="سبيكة ذهب"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="p-body">
+                        <div class="p-name ">
+                            سبيكة ذهب                        </div>
+
+                                                    <div class="p-price">
+                                <span>6,000 ريال</span>
+                            </div>
+                        
+                        <div class="p-actions">
+                            <button
+                                class="btn-buy buy-btn "
+                                type="button"
+                                data-product-id="5"
+                                data-is-sdad="0"
+                                data-is-unavailable="0"
+                                data-product-name="سبيكة ذهب"
+                                                            >
+                                <i class="fas fa-bolt"></i>
+                                شراء                            </button>
+
+                            <!--<button class="btn-ghost" type="button" onclick="document.getElementById('prod-5').scrollIntoView({behavior:'smooth',block:'center'});" title="عرض">-->
+                            <!--    <i class="fas fa-eye"></i>-->
+                            <!--</button>-->
+                        </div>
+                    </div>
+                </div>
+                            <div class="product-card" id="prod-6" data-name="سبيكة ذهب">
+
+                   
+
+                    <div class="p-media">
+                        <img
+                            src="assets/images/gold.png"
+                            alt="سبيكة ذهب"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="p-body">
+                        <div class="p-name ">
+                            سبيكة ذهب                        </div>
+
+                                                    <div class="p-price">
+                                <span>12,000 ريال</span>
+                            </div>
+                        
+                        <div class="p-actions">
+                            <button
+                                class="btn-buy buy-btn "
+                                type="button"
+                                data-product-id="6"
+                                data-is-sdad="0"
+                                data-is-unavailable="0"
+                                data-product-name="سبيكة ذهب"
+                                                            >
+                                <i class="fas fa-bolt"></i>
+                                شراء                            </button>
+
+                            <!--<button class="btn-ghost" type="button" onclick="document.getElementById('prod-6').scrollIntoView({behavior:'smooth',block:'center'});" title="عرض">-->
+                            <!--    <i class="fas fa-eye"></i>-->
+                            <!--</button>-->
+                        </div>
+                    </div>
+                </div>
+                            <div class="product-card" id="prod-7" data-name="سبيكة ذهب">
+
+                   
+
+                    <div class="p-media">
+                        <img
+                            src="assets/images/gold.png"
+                            alt="سبيكة ذهب"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="p-body">
+                        <div class="p-name ">
+                            سبيكة ذهب                        </div>
+
+                                                    <div class="p-price">
+                                <span>24,000 ريال</span>
+                            </div>
+                        
+                        <div class="p-actions">
+                            <button
+                                class="btn-buy buy-btn "
+                                type="button"
+                                data-product-id="7"
+                                data-is-sdad="0"
+                                data-is-unavailable="0"
+                                data-product-name="سبيكة ذهب"
+                                                            >
+                                <i class="fas fa-bolt"></i>
+                                شراء                            </button>
+
+                            <!--<button class="btn-ghost" type="button" onclick="document.getElementById('prod-7').scrollIntoView({behavior:'smooth',block:'center'});" title="عرض">-->
+                            <!--    <i class="fas fa-eye"></i>-->
+                            <!--</button>-->
+                        </div>
+                    </div>
+                </div>
+                            <div class="product-card" id="prod-8" data-name="سبيكة ذهب">
+
+                   
+
+                    <div class="p-media">
+                        <img
+                            src="assets/images/gold.png"
+                            alt="سبيكة ذهب"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="p-body">
+                        <div class="p-name ">
+                            سبيكة ذهب                        </div>
+
+                                                    <div class="p-price">
+                                <span>36,000 ريال</span>
+                            </div>
+                        
+                        <div class="p-actions">
+                            <button
+                                class="btn-buy buy-btn "
+                                type="button"
+                                data-product-id="8"
+                                data-is-sdad="0"
+                                data-is-unavailable="0"
+                                data-product-name="سبيكة ذهب"
+                                                            >
+                                <i class="fas fa-bolt"></i>
+                                شراء                            </button>
+
+                            <!--<button class="btn-ghost" type="button" onclick="document.getElementById('prod-8').scrollIntoView({behavior:'smooth',block:'center'});" title="عرض">-->
+                            <!--    <i class="fas fa-eye"></i>-->
+                            <!--</button>-->
+                        </div>
+                    </div>
+                </div>
+                            <div class="product-card" id="prod-9" data-name="سبيكة ذهب">
+
+                   
+
+                    <div class="p-media">
+                        <img
+                            src="assets/images/gold.png"
+                            alt="سبيكة ذهب"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="p-body">
+                        <div class="p-name ">
+                            سبيكة ذهب                        </div>
+
+                                                    <div class="p-price">
+                                <span>48,000 ريال</span>
+                            </div>
+                        
+                        <div class="p-actions">
+                            <button
+                                class="btn-buy buy-btn "
+                                type="button"
+                                data-product-id="9"
+                                data-is-sdad="0"
+                                data-is-unavailable="0"
+                                data-product-name="سبيكة ذهب"
+                                                            >
+                                <i class="fas fa-bolt"></i>
+                                شراء                            </button>
+
+                            <!--<button class="btn-ghost" type="button" onclick="document.getElementById('prod-9').scrollIntoView({behavior:'smooth',block:'center'});" title="عرض">-->
+                            <!--    <i class="fas fa-eye"></i>-->
+                            <!--</button>-->
+                        </div>
+                    </div>
+                </div>
+                            <div class="product-card" id="prod-321" data-name="سبيكة ذهب">
+
+                   
+
+                    <div class="p-media">
+                        <img
+                            src="assets/images/gold.png"
+                            alt="سبيكة ذهب"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="p-body">
+                        <div class="p-name ">
+                            سبيكة ذهب                        </div>
+
+                                                    <div class="p-price">
+                                <span>72,000 ريال</span>
+                            </div>
+                        
+                        <div class="p-actions">
+                            <button
+                                class="btn-buy buy-btn "
+                                type="button"
+                                data-product-id="321"
+                                data-is-sdad="0"
+                                data-is-unavailable="0"
+                                data-product-name="سبيكة ذهب"
+                                                            >
+                                <i class="fas fa-bolt"></i>
+                                شراء                            </button>
+
+                            <!--<button class="btn-ghost" type="button" onclick="document.getElementById('prod-321').scrollIntoView({behavior:'smooth',block:'center'});" title="عرض">-->
+                            <!--    <i class="fas fa-eye"></i>-->
+                            <!--</button>-->
+                        </div>
+                    </div>
+                </div>
+                            <div class="product-card" id="prod-367" data-name="سبيكة ذهب">
+
+                   
+
+                    <div class="p-media">
+                        <img
+                            src="assets/images/1778510104_gold.jpg"
+                            alt="سبيكة ذهب"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="p-body">
+                        <div class="p-name ">
+                            سبيكة ذهب                        </div>
+
+                                                    <div class="p-price">
+                                <span>108,000 ريال</span>
+                            </div>
+                        
+                        <div class="p-actions">
+                            <button
+                                class="btn-buy buy-btn "
+                                type="button"
+                                data-product-id="367"
+                                data-is-sdad="0"
+                                data-is-unavailable="0"
+                                data-product-name="سبيكة ذهب"
+                                                            >
+                                <i class="fas fa-bolt"></i>
+                                شراء                            </button>
+
+                            <!--<button class="btn-ghost" type="button" onclick="document.getElementById('prod-367').scrollIntoView({behavior:'smooth',block:'center'});" title="عرض">-->
+                            <!--    <i class="fas fa-eye"></i>-->
+                            <!--</button>-->
+                        </div>
+                    </div>
+                </div>
+                    </div>
+    </section>
+
+    
+    <section class="section" id="barPackageSection">
+        <div class="section-head">
+            <div>
+                <div class="section-title">شراء سريع</div>
+            </div>
+        </div>
+
+        <div class="bar-pack-card">
+            <div class="bar-pack-grid">
+                <div class="bar-pack-label">
+                    <span>الباقة</span>
+                    <span style="display:flex;align-items:center;gap:8px;">
+                        <i class="fas fa-cubes" style="color:var(--gold2)"></i>
+                        <span>8 سبيكة متاحة</span>
+                    </span>
+                </div>
+
+                <select class="bar-pack-select" id="barPackageSelect">
+                    <option value="">اختر</option>
+                                                                                                    <option
+                                value="4"
+                                data-price="4000"
+                                data-index="1"
+                                data-is-unavailable="0"
+                            >
+                                1                            </option>
+                                                                                <option
+                                value="5"
+                                data-price="6000"
+                                data-index="2"
+                                data-is-unavailable="0"
+                            >
+                                2                            </option>
+                                                                                <option
+                                value="6"
+                                data-price="12000"
+                                data-index="3"
+                                data-is-unavailable="0"
+                            >
+                                3                            </option>
+                                                                                <option
+                                value="7"
+                                data-price="24000"
+                                data-index="4"
+                                data-is-unavailable="0"
+                            >
+                                4                            </option>
+                                                                                <option
+                                value="8"
+                                data-price="36000"
+                                data-index="5"
+                                data-is-unavailable="0"
+                            >
+                                5                            </option>
+                                                                                <option
+                                value="9"
+                                data-price="48000"
+                                data-index="6"
+                                data-is-unavailable="0"
+                            >
+                                6                            </option>
+                                                                                <option
+                                value="321"
+                                data-price="72000"
+                                data-index="7"
+                                data-is-unavailable="0"
+                            >
+                                7                            </option>
+                                                                                <option
+                                value="367"
+                                data-price="108000"
+                                data-index="8"
+                                data-is-unavailable="0"
+                            >
+                                8                            </option>
+                                                            </select>
+
+                <div class="bar-pack-hint">
+                    اختر رقم الباقة من (1) إلى (8)، وسيظهر السعر مباشرةً.
+                </div>
+
+                <div class="bar-pack-sep"></div>
+
+                <div class="bar-pack-price-row">
+                    <div class="price" id="barPackagePrice">0 ريال</div>
+                    <div class="cap">السعر</div>
+                </div>
+
+                <button class="bar-pack-buy" id="barPackageBuyBtn" type="button"  style="">
+                    <i class="fas fa-bag-shopping"></i>
+                    شراء السبيكة
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Reviews -->
+    <section class="section">
+        <div class="section-head">
+            <div>
+                <div class="section-title">آراء العملاء</div>
+            </div>
+        </div>
+
+        <div class="reviews-row" id="reviewsSlider">
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم فاطمة العنزي</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تحويل قيمة الذهب تم بسرعة مذهلة، شعرت بالراحة والثقة في كل خطوة. التقسيط عبر تابي كان واضح وسلس، وفريق الدعم كان متعاون جدًا وأجاب على كل أسئلتي بصبر، تجربة رائعة حقًا.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو محمد العنزي</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تجربة جيدة جدًا، التحويل تم بسرعة، لكن الرد على بعض استفساراتي كان أبطأ من المتوقع. العملية كانت واضحة، والتقسيط عبر تابي مريح.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم مريم آل فهد</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تجربة ممتازة جدًا، التحويل وصل في نفس اليوم، وكل شيء كان واضح من البداية. أحببت طريقة التعامل، والتقسيط عبر تمارا كان مريح وسهل جدًا.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو عبدالله آل فهد</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">التحويل وصل في وقت مناسب، العملية كانت جيدة جدًا، وفريق الدعم متعاون، فقط أود لو كانت سرعة الردود أفضل قليلًا.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم سارة آل سعود</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">خدمة رائعة، فريق الدعم متعاون وشرح لي كل التفاصيل بشكل مبسط. التحويل تم بشكل سريع وآمن، شعرت بالثقة التامة أثناء العملية.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو خالد آل سعود</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">التجربة جيدة، التحويل تم بشكل سلس، لكن شعرت ببعض الإرباك في خطوات التقسيط الأولى. الفريق شرح كل شيء بعد ذلك بشكل واضح.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم هدى البلوشي</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">العملية كانت سلسة جدًا، كل شيء واضح منذ البداية، التحويل تم بدون أي مشاكل، وسهولة التقسيط جعلت التجربة ممتازة جدًا، سأكرر التعامل بالتأكيد.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو فهد البلوشي</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">عملية التحويل كانت جيدة جدًا، كل شيء واضح، لكن أحيانًا استغرق الرد على الاستفسارات وقتًا أطول مما توقعت.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم نورة آل نهيان</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تحويل قيمة الذهب تم بسرعة كبيرة، العملية مريحة جدًا، وفريق الدعم كان متعاون جدًا واحترافي. أشعر بالأمان الكامل أثناء التعامل معهم.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو ناصر آل نهيان</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">التقسيط عبر تمارا مريح وسهل، والتحويل تم بشكل جيد، لكن شعرت بأن العملية تحتاج توضيحًا أكثر لبعض التفاصيل الصغيرة.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم ريم آل مكتوم</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تجربة رائعة، التحويل وصل سريعًا، والتقسيط عبر تابي كان سلسًا وواضحًا، أحببت طريقة التواصل والشرح التفصيلي.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو سلطان آل مكتوم</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تجربة جيدة، التحويل وصل بشكل صحيح وسلس، وفريق الدعم كان ودود، لكن أرى أن بعض الخطوات يمكن تبسيطها أكثر.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم جواهر آل راشد</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">التحويل تم في وقت قياسي، العملية واضحة ومريحة، وفريق الدعم يشرح كل خطوة بالتفصيل، شعرت بالثقة التامة أثناء التعامل.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو راشد آل راشد</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">العملية كانت مريحة بشكل عام، التحويل وصل، وفريق الدعم متعاون، فقط يمكن تحسين سرعة الردود أحيانًا.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم سلمى آل سعيد</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تجربة ممتازة جدًا، العملية سهلة وواضحة، التحويل تم بسرعة وفريق الدعم متعاون جدًا، أشعر بالراحة عند التعامل معهم.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو عيسى آل سعيد</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تجربة جيدة جدًا، التحويل تم بشكل سلس، لكن واجهت بعض الصعوبات في فهم الخطوات الأولى للتقسيط.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم عائشة آل زايد</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">التحويل وصل في نفس اليوم، العملية كانت واضحة ومريحة، وفريق الدعم لطيف ومتعاون، شعرت بأن كل شيء تحت السيطرة.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو حمد آل زايد</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">عملية التحويل كانت واضحة، وفريق الدعم متعاون، لكن استغرق الرد على استفساراتي وقتًا أطول من المتوقع.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم حصة آل خليفة</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تجربة رائعة وسلسة جدًا، التحويل تم بسرعة، وفريق الدعم كان متجاوب جدًا مع استفساراتي، أشعر بالثقة الكاملة في التعامل معهم.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو بدر آل خليفة</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">التجربة جيدة، التحويل وصل في وقت معقول، وفريق الدعم شرح كل شيء، فقط أرى أن بعض الخطوات تحتاج تبسيط.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم نجلاء آل مشاري</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">عملية التحويل كانت ممتازة، كل شيء واضح منذ البداية، التقسيط عبر تمارا كان سلس، وفريق الدعم يجيب على كل سؤال بسرعة ولباقة.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو يوسف آل مشاري</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">التحويل تم بسرعة جيدة، العملية كانت واضحة، لكن واجهت بعض الصعوبة في فهم الخطوات الأولى، تجربة جيدة عامة.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم شيخة آل حمد</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تحويل القيمة تم بسرعة، العملية مريحة جدًا وفريق الدعم متعاون وودود، شعرت بأن التعامل آمن وموثوق جدًا.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو فيصل آل حمد</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">التقسيط عبر تابي سلس، التحويل وصل بدون مشاكل، لكن أود لو كانت المعلومات الأولية أكثر تفصيلًا للعميل الجديد.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم ماسة آل سعود</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تجربة ممتازة، التحويل وصل بسرعة كبيرة، وفريق الدعم شرح كل خطوة بطريقة واضحة، شعرت بالراحة والثقة أثناء العملية.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو تركي العنزي</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تجربة جيدة جدًا، التحويل وصل بشكل سلس، وفريق الدعم متعاون، لكن استغرق الرد على بعض الأسئلة وقتًا أطول.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم دانة آل جابر</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">العملية كانت سلسة جدًا، التحويل تم بدون أي مشاكل، وفريق الدعم متعاون ويهتم بكل التفاصيل، شعور رائع بالثقة.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو سعود آل سعود</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">العملية جيدة، التحويل وصل بسرعة، لكن شعرت ببعض التعقيد في الخطوات الأولى، بعد ذلك كانت تجربة سلسة جدًا.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أم هالة آل خالد</div>
+                            <div class="stars">
+                                ★★★★★                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">تحويل الذهب تم بسرعة، كل شيء واضح من البداية، التقسيط سهل ومرن، وفريق الدعم متجاوب جدًا، تجربة لا يمكن أن أنساها.</div>
+                </div>
+                            <div class="review">
+                    <div class="r-head">
+                        <div class="avatar">أ</div>
+                        <div>
+                            <div class="r-name">أبو عبدالعزيز آل مكتوم</div>
+                            <div class="stars">
+                                ★★★★☆                            </div>
+                        </div>
+                    </div>
+                    <div class="r-text">التجربة جيدة، التحويل تم بدون مشاكل، وفريق الدعم متعاون جدًا، فقط أرى أن بعض التفاصيل يمكن توضيحها أكثر.</div>
+                </div>
+                    </div>
+
+            </section>
+
+    <!-- ✅ Payment methods -->
+    <section class="section">
+        <div class="section-head">
+            <div>
+                <div class="section-title">طرق الدفع</div>
+            </div>
+        </div>
+
+        <div class="pay-grid">
+                            <div class="pay">
+                    <img src="pay/pay1.jpg" alt="طريقة دفع 1">
+                </div>
+                            <div class="pay">
+                    <img src="pay/pay2.jpg" alt="طريقة دفع 2">
+                </div>
+                            <div class="pay">
+                    <img src="pay/pay3.jpg" alt="طريقة دفع 3">
+                </div>
+                            <div class="pay">
+                    <img src="pay/pay4.jpg" alt="طريقة دفع 4">
+                </div>
+                            <div class="pay">
+                    <img src="pay/pay5.jpg" alt="طريقة دفع 5">
+                </div>
+                            <div class="pay">
+                    <img src="pay/pay6.jpg" alt="طريقة دفع 6">
+                </div>
+                            <div class="pay">
+                    <img src="pay/pay7.jpg" alt="طريقة دفع 7">
+                </div>
+                            <div class="pay">
+                    <img src="pay/pay8.jpg" alt="طريقة دفع 8">
+                </div>
+                            <div class="pay">
+                    <img src="pay/pay9.jpg" alt="طريقة دفع 9">
+                </div>
+                            <div class="pay">
+                    <img src="pay/pay10.jpg" alt="طريقة دفع 10">
+                </div>
+                            <div class="pay">
+                    <img src="pay/pay11.jpg" alt="طريقة دفع 11">
+                </div>
+                            <div class="pay">
+                    <img src="pay/pay12.jpg" alt="طريقة دفع 12">
+                </div>
+                    </div>
+    </section>
+
+    <!-- ✅ Footer -->
+    <footer class="footer">
+        <h3>تواصل معنا</h3>
+        <div class="muted">
+                                                <div style="display:flex;align-items:center;gap:10px;margin-top:6px;">
+                        <i class="fas fa-phone" style="color:var(--gold2)"></i>
+                        <span style="font-weight:900;">0507540028</span>
+                    </div>
+                            
+            <div style="display:flex;align-items:center;gap:10px;margin-top:6px;">
+                <i class="fas fa-envelope" style="color:var(--gold2)"></i>
+                <span style="font-weight:900;">aqd-almha@almha.com</span>
+            </div>
+
+            <div style="display:flex;align-items:center;gap:10px;margin-top:6px;">
+                <i class="fas fa-map-marker-alt" style="color:var(--gold2)"></i>
+                <span style="font-weight:900;">المملكة العربية السعودية</span>
+            </div>
+        </div>
+
+        <div class="wa-stack">
+            <a class="wa-item wa-channel-item" href="https://whatsapp.com/channel/0029VayvU3zHLHQbnuWz9Y1a" target="_blank" rel="noopener">
+                <span class="wa-icon wa-channel-icon"><i class="fab fa-whatsapp"></i></span>
+                <span>
+                    <div class="wa-channel-title">تابع قناة الشروط والسياسة  </div>
+                    <div class="wa-channel-sub">اضغط هنا للمتابعة</div>
+                </span>
+                <span class="wa-channel-badge"><i class="fas fa-arrow-up-right-from-square"></i></span>
+            </a>
+        </div>
+
+                    <div class="wa-stack">
+                                                                                <a class="wa-item" href="https://wa.me/966507540028" target="_blank" rel="noopener">
+                            <span class="wa-icon"><i class="fab fa-whatsapp"></i></span>
+                            <span>
+                                <div class="wa-number">0507540028</div>
+                                <div style="font-size:12px;color:var(--muted);font-weight:900;">واتساب</div>
+                            </span>
+                        </a>
+                                                </div>
+        
+        <div class="footer-grid">
+            <div>
+                <h3 style="margin-top:8px;">روابط سريعة</h3>
+
+                <!-- ✅✅✅ هنا تم “تظبيط” الروابط السريعة بشكل احترافي -->
+                <ul class="quick">
+                    <li>
+                        <a href="links/index2.html">
+                            <span class="q-left">
+                                <span class="q-ico"><i class="fas fa-circle-info"></i></span>
+                                <span class="q-txt">
+                                    <span class="q-title">من نحن</span>
+                                    <span class="q-sub">تعرف علينا</span>
+                                </span>
+                            </span>
+                            <span class="q-arrow"><i class="fas fa-chevron-left"></i></span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="links/index3.html">
+                            <span class="q-left">
+                                <span class="q-ico"><i class="fas fa-file-contract"></i></span>
+                                <span class="q-txt">
+                                    <span class="q-title">الشروط</span>
+                                    <span class="q-sub">سياسة الاستخدام</span>
+                                </span>
+                            </span>
+                            <span class="q-arrow"><i class="fas fa-chevron-left"></i></span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="links/index4.html">
+                            <span class="q-left">
+                                <span class="q-ico"><i class="fas fa-shield-halved"></i></span>
+                                <span class="q-txt">
+                                    <span class="q-title">الخصوصية</span>
+                                    <span class="q-sub">حماية بياناتك</span>
+                                </span>
+                            </span>
+                            <span class="q-arrow"><i class="fas fa-chevron-left"></i></span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="links/index5.html">
+                            <span class="q-left">
+                                <span class="q-ico"><i class="fas fa-rotate-left"></i></span>
+                                <span class="q-txt">
+                                    <span class="q-title">الاسترجاع</span>
+                                    <span class="q-sub">إرجاع واستبدال</span>
+                                </span>
+                            </span>
+                            <span class="q-arrow"><i class="fas fa-chevron-left"></i></span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="links/index6.html">
+                            <span class="q-left">
+                                <span class="q-ico"><i class="fas fa-ruler-combined"></i></span>
+                                <span class="q-txt">
+                                    <span class="q-title">مقاس الخاتم</span>
+                                    <span class="q-sub">دليل المقاسات</span>
+                                </span>
+                            </span>
+                            <span class="q-arrow"><i class="fas fa-chevron-left"></i></span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="links/index7.html">
+                            <span class="q-left">
+                                <span class="q-ico"><i class="fas fa-scale-balanced"></i></span>
+                                <span class="q-txt">
+                                    <span class="q-title">أحكام شرعية</span>
+                                    <span class="q-sub">معلومات مهمة</span>
+                                </span>
+                            </span>
+                            <span class="q-arrow"><i class="fas fa-chevron-left"></i></span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="links/index8.html">
+                            <span class="q-left">
+                                <span class="q-ico"><i class="fas fa-truck-fast"></i></span>
+                                <span class="q-txt">
+                                    <span class="q-title">التوصيل</span>
+                                    <span class="q-sub">الشحن والمناطق</span>
+                                </span>
+                            </span>
+                            <span class="q-arrow"><i class="fas fa-chevron-left"></i></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+  <div class="muted">
+  </div>
+
+  <!-- ✅ التوثيق والضريبة (مضاف) -->
+  <div class="tax-card">
+    <!-- الضريبة + التوثيق -->
+    <div class="card fade-in">
+      <div class="card-inner">
+        <div class="section-title" style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+          <h3 style="margin:0">التوثيق والضريبة</h3>
+          <div class="mini">مستندات</div>
+        </div>
+
+        <div class="mini-card">
+          <div class="tax">
+            <a href="https://mc.gov.sa/ar/eservices/Pages/Commercial-data.aspx" target="_blank" rel="noopener">
+              <img src="uploads/img%20(5).jpg" alt="شعار الزكاة والدخل" class="vat">
+            </a>
+            <div>
+              رقم السجل التجاري<br>
+              <span style="color:#2A2008;font-weight:1000">4032227630</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini-card" style="margin-top:0">
+          <div class="footer-info">
+            <a href="https://eauthenticate.bausiiness1sa.sbs/certificate-details.html" target="_blank" rel="noopener">
+              <img src="uploads/img%20(6).jpg" alt="وزارة التجارة">
+            </a>
+            <div>موثق لدى منصة الاعمال السعودية</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+
+        <div class="copyright">
+            © 2026 مؤسسة محمد زائد علي الزهراني للذهب — جميع الحقوق محفوظة.
+        </div>
+    </footer>
+
+</div>
+
+<!-- ✅ Bottom Nav -->
+<nav class="bottom-nav" role="navigation" aria-label="القائمة السفلية">
+    <a href="index.html" class="nav-item active">
+        <i class="fas fa-house"></i>
+        <span>الرئيسية</span>
+    </a>
+    <a href="auth.html" class="nav-item">
+        <i class="fas fa-user"></i>
+        <span>حسابي</span>
+    </a>
+</nav>
+
+<!-- ✅ Bottom Sheet (قائمة المنتجات) -->
+<div class="sheet-backdrop" id="sheetBackdrop"></div>
+<aside class="sheet" id="sheet" aria-hidden="true">
+    <div class="handle"></div>
+    <div class="sheet-head">
+        <div class="sheet-title">
+            <i class="fas fa-gem" style="color:var(--gold2)"></i>
+            <span>قائمة المنتجات</span>
+        </div>
+        <button class="sheet-close" id="closeSheetBtn" type="button" aria-label="إغلاق">
+            <i class="fas fa-xmark"></i>
+        </button>
+    </div>
+    <div class="sheet-body">
+        <div class="sheet-list">
+                            <div class="sheet-row" data-scroll-to="prod-367">
+                    <div class="sheet-thumb">
+                        <img src="assets/images/1778510104_gold.jpg" alt="سبيكة ذهب">
+                    </div>
+                    <div class="sheet-info">
+                        <div class="sheet-name">سبيكة ذهب</div>
+                        <div class="sheet-price">
+                            108,000 ريال                        </div>
+                    </div>
+                    <div style="color:var(--gold2);font-weight:900;"><i class="fas fa-chevron-left"></i></div>
+                </div>
+                            <div class="sheet-row" data-scroll-to="prod-321">
+                    <div class="sheet-thumb">
+                        <img src="assets/images/gold.png" alt="سبيكة ذهب">
+                    </div>
+                    <div class="sheet-info">
+                        <div class="sheet-name">سبيكة ذهب</div>
+                        <div class="sheet-price">
+                            72,000 ريال                        </div>
+                    </div>
+                    <div style="color:var(--gold2);font-weight:900;"><i class="fas fa-chevron-left"></i></div>
+                </div>
+                            <div class="sheet-row" data-scroll-to="prod-9">
+                    <div class="sheet-thumb">
+                        <img src="assets/images/gold.png" alt="سبيكة ذهب">
+                    </div>
+                    <div class="sheet-info">
+                        <div class="sheet-name">سبيكة ذهب</div>
+                        <div class="sheet-price">
+                            48,000 ريال                        </div>
+                    </div>
+                    <div style="color:var(--gold2);font-weight:900;"><i class="fas fa-chevron-left"></i></div>
+                </div>
+                            <div class="sheet-row" data-scroll-to="prod-8">
+                    <div class="sheet-thumb">
+                        <img src="assets/images/gold.png" alt="سبيكة ذهب">
+                    </div>
+                    <div class="sheet-info">
+                        <div class="sheet-name">سبيكة ذهب</div>
+                        <div class="sheet-price">
+                            36,000 ريال                        </div>
+                    </div>
+                    <div style="color:var(--gold2);font-weight:900;"><i class="fas fa-chevron-left"></i></div>
+                </div>
+                            <div class="sheet-row" data-scroll-to="prod-7">
+                    <div class="sheet-thumb">
+                        <img src="assets/images/gold.png" alt="سبيكة ذهب">
+                    </div>
+                    <div class="sheet-info">
+                        <div class="sheet-name">سبيكة ذهب</div>
+                        <div class="sheet-price">
+                            24,000 ريال                        </div>
+                    </div>
+                    <div style="color:var(--gold2);font-weight:900;"><i class="fas fa-chevron-left"></i></div>
+                </div>
+                            <div class="sheet-row" data-scroll-to="prod-6">
+                    <div class="sheet-thumb">
+                        <img src="assets/images/gold.png" alt="سبيكة ذهب">
+                    </div>
+                    <div class="sheet-info">
+                        <div class="sheet-name">سبيكة ذهب</div>
+                        <div class="sheet-price">
+                            12,000 ريال                        </div>
+                    </div>
+                    <div style="color:var(--gold2);font-weight:900;"><i class="fas fa-chevron-left"></i></div>
+                </div>
+                            <div class="sheet-row" data-scroll-to="prod-5">
+                    <div class="sheet-thumb">
+                        <img src="assets/images/gold.png" alt="سبيكة ذهب">
+                    </div>
+                    <div class="sheet-info">
+                        <div class="sheet-name">سبيكة ذهب</div>
+                        <div class="sheet-price">
+                            6,000 ريال                        </div>
+                    </div>
+                    <div style="color:var(--gold2);font-weight:900;"><i class="fas fa-chevron-left"></i></div>
+                </div>
+                            <div class="sheet-row" data-scroll-to="prod-4">
+                    <div class="sheet-thumb">
+                        <img src="assets/images/gold.png" alt="سبيكة ذهب">
+                    </div>
+                    <div class="sheet-info">
+                        <div class="sheet-name">سبيكة ذهب</div>
+                        <div class="sheet-price">
+                            4,000 ريال                        </div>
+                    </div>
+                    <div style="color:var(--gold2);font-weight:900;"><i class="fas fa-chevron-left"></i></div>
+                </div>
+                    </div>
+    </div>
+</aside>
+
+<script>
+    // ✅ Alerts
+    function showAlert(message, type = 'info') {
+        const alert = document.createElement('div');
+        alert.className = 'alert-message';
+
+        let icon = 'fa-circle-info';
+        let tone = 'rgba(255,255,255,.92)';
+        let border = 'rgba(15,18,22,.10)';
+
+        if (type === 'success') { icon = 'fa-circle-check'; border = 'rgba(34,197,94,.25)'; }
+        if (type === 'error')   { icon = 'fa-triangle-exclamation'; border = 'rgba(239,68,68,.25)'; }
+
+        alert.style.borderColor = border;
+        alert.style.background = tone;
+
+        alert.innerHTML = `<i class="fas ${icon}" style="color:var(--gold2)"></i><span>${message}</span>`;
+        document.body.appendChild(alert);
+
+        setTimeout(() => {
+            alert.style.opacity = '0';
+            alert.style.transform = 'translateX(-50%) translateY(-10px)';
+            alert.style.transition = 'all .25s ease';
+            setTimeout(() => alert.remove(), 250);
+        }, 2600);
+    }
+
+    // ✅ Bottom Sheet
+    const sheetBackdrop = document.getElementById('sheetBackdrop');
+    const sheet = document.getElementById('sheet');
+    const openSheetBtn = document.getElementById('openSheetBtn');
+    const closeSheetBtn = document.getElementById('closeSheetBtn');
+
+    function openSheet(){
+        sheetBackdrop.classList.add('active');
+        sheet.classList.add('active');
+        sheet.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+    }
+    function closeSheet(){
+        sheetBackdrop.classList.remove('active');
+        sheet.classList.remove('active');
+        sheet.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+
+    openSheetBtn.addEventListener('click', openSheet);
+    closeSheetBtn.addEventListener('click', closeSheet);
+    sheetBackdrop.addEventListener('click', closeSheet);
+    document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') closeSheet(); });
+
+    document.querySelectorAll('.sheet-row').forEach(row => {
+        row.addEventListener('click', function() {
+            const targetId = this.getAttribute('data-scroll-to');
+            const targetElement = document.getElementById(targetId);
+            closeSheet();
+            if (targetElement) {
+                setTimeout(() => {
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    targetElement.style.outline = '3px solid rgba(212,175,55,.35)';
+                    targetElement.style.outlineOffset = '3px';
+                    setTimeout(() => { targetElement.style.outline = ''; targetElement.style.outlineOffset=''; }, 1200);
+                }, 220);
+            }
+        });
+    });
+
+    // ✅ Scroll Top
+    document.getElementById('scrollTopBtn').addEventListener('click', ()=> {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ✅✅✅ سلايدر السبائك: RTL + كل سحبة = منتج واحد
+    function initProductsSwipeOneStep() {
+        const scroller = document.getElementById('productsContainer');
+        if (!scroller) return;
+
+        const RTL_TYPE = (function detectRtlScrollType(){
+            const div = document.createElement('div');
+            div.style.width = '100px';
+            div.style.height = '100px';
+            div.style.overflow = 'scroll';
+            div.style.direction = 'rtl';
+            div.style.position = 'absolute';
+            div.style.top = '-9999px';
+            const inner = document.createElement('div');
+            inner.style.width = '200px';
+            inner.style.height = '1px';
+            div.appendChild(inner);
+            document.body.appendChild(div);
+
+            div.scrollLeft = 0;
+            const initial = div.scrollLeft;
+            div.scrollLeft = 1;
+            const after = div.scrollLeft;
+
+            document.body.removeChild(div);
+
+            if (after < 0) return 'negative';
+            if (initial > 0) return 'reverse';
+            return 'default';
+        })();
+
+        function isRTL() {
+            return getComputedStyle(scroller).direction === 'rtl';
+        }
+
+        function maxScroll() {
+            return Math.max(0, scroller.scrollWidth - scroller.clientWidth);
+        }
+
+        // 0 = أقصى اليمين (بداية RTL)
+        function getPos() {
+            if (!isRTL()) return scroller.scrollLeft;
+
+            const max = maxScroll();
+            if (RTL_TYPE === 'negative') return -scroller.scrollLeft;
+            return max - scroller.scrollLeft;
+        }
+
+        function setPos(pos) {
+            pos = Math.max(0, Math.min(pos, maxScroll()));
+
+            if (!isRTL()) {
+                scroller.scrollLeft = pos;
+                return;
+            }
+
+            const max = maxScroll();
+            if (RTL_TYPE === 'negative') {
+                scroller.scrollLeft = -pos;
+                return;
+            }
+            scroller.scrollLeft = max - pos;
+        }
+
+        function visibleCards() {
+            return Array.from(scroller.querySelectorAll('.product-card')).filter(el => el.offsetParent !== null);
+        }
+
+        function getGapPx() {
+            const cs = getComputedStyle(scroller);
+            const g = parseFloat(cs.columnGap || cs.gap || '0') || 0;
+            return g;
+        }
+
+        function stepWidth() {
+            const cards = visibleCards();
+            if (!cards.length) return 0;
+            const card = cards[0];
+            return card.getBoundingClientRect().width + getGapPx();
+        }
+
+        function currentIndex() {
+            const w = stepWidth();
+            if (!w) return 0;
+            return Math.round(getPos() / w);
+        }
+
+        function scrollToIndex(idx) {
+            const w = stepWidth();
+            if (!w) return;
+
+            const cards = visibleCards();
+            const maxIdx = Math.max(0, cards.length - 1);
+            const clamped = Math.max(0, Math.min(idx, maxIdx));
+
+            setPos(clamped * w);
+            scroller.scrollTo({ left: scroller.scrollLeft, behavior: 'smooth' });
+        }
+
+        // ✅ ابدأ من أقصى اليمين
+        setPos(0);
+
+        let startX = 0;
+        let isDown = false;
+        let locked = false;
+
+        scroller.addEventListener('pointerdown', (e) => {
+            if (e.pointerType !== 'touch') return;
+            isDown = true;
+            locked = false;
+            startX = e.clientX;
+        }, {passive:true});
+
+        scroller.addEventListener('pointermove', (e) => {
+            if (!isDown) return;
+            const dx = e.clientX - startX;
+            if (Math.abs(dx) > 8) locked = true;
+        }, {passive:true});
+
+        scroller.addEventListener('pointerup', (e) => {
+            if (!isDown) return;
+            isDown = false;
+
+            const dx = e.clientX - startX;
+            const threshold = Math.min(60, scroller.clientWidth * 0.12);
+
+            if (!locked || Math.abs(dx) < threshold) {
+                scrollToIndex(currentIndex());
+                return;
+            }
+
+            const dir = (dx < 0) ? +1 : -1;
+            scrollToIndex(currentIndex() + dir);
+        }, {passive:true});
+
+        scroller.addEventListener('pointercancel', () => { isDown = false; }, {passive:true});
+    }
+
+    // ✅ Search فلترة داخل الصفحة + رجوع لبداية السلايدر (يمين)
+    const searchInput = document.getElementById('productsSearch');
+    searchInput.addEventListener('input', function(){
+        const q = (this.value || '').trim().toLowerCase();
+        document.querySelectorAll('#productsContainer .product-card').forEach(card=>{
+            const n = card.getAttribute('data-name') || '';
+            card.style.display = (!q || n.includes(q)) ? '' : 'none';
+        });
+
+        const scroller = document.getElementById('productsContainer');
+        if (scroller) {
+            scroller.scrollTo({ left: scroller.scrollLeft, behavior: 'auto' });
+        }
+    });
+
+
+
+    // price map: product-id → SAR price
+    const PRICE_MAP = {
+        '4':   4000,
+        '5':   6000,
+        '6':   12000,
+        '7':   24000,
+        '8':   36000,
+        '9':   48000,
+        '321': 72000,
+        '367': 108000
+    };
+
+    function buyNow(productId) {
+        const card   = document.querySelector(`.buy-btn[data-product-id="${productId}"]`);
+        const name   = card ? (card.getAttribute('data-product-name') || 'سبيكة ذهب') : 'سبيكة ذهب';
+        const price  = PRICE_MAP[String(productId)] || 0;
+        const params = new URLSearchParams({
+            id:     productId,
+            name:   name,
+            price:  price,
+            karat:  '24',
+            weight: 0
+        });
+        window.location.href = 'checkout.html?' + params.toString();
+    }
+
+    // ✅ Buy buttons
+    function initBuyNowButtons() {
+        document.querySelectorAll('.buy-btn').forEach(btn => {
+            btn.addEventListener('click', async function(e) {
+                e.stopPropagation();
+
+                const productId = this.getAttribute('data-product-id');
+                const isSdad = this.getAttribute('data-is-sdad') === '1';
+                const isUnavailable = this.getAttribute('data-is-unavailable') === '1';
+
+                if (isUnavailable) {
+                    showAlert('هذا المنتج غير متوفر حالياً', 'error');
+                    return;
+                }
+
+                // تحقق من تسجيل الدخول قبل الانتقال للدفع
+                const authed = await window.requireAuth();
+                if (!authed) return;
+
+                const _card  = document.querySelector(`.buy-btn[data-product-id="${productId}"]`);
+                const _name  = _card ? (_card.getAttribute('data-product-name') || 'سبيكة ذهب') : 'سبيكة ذهب';
+                const _price = PRICE_MAP[String(productId)] || 0;
+                const _p = new URLSearchParams({ id: productId, name: _name, price: _price, karat: '24', weight: 0 });
+                window.location.href = 'checkout.html?' + _p.toString();
+            });
+        });
+    }
+
+    // ✅✅✅ (جديد) سيكشن الباقة: تحديث السعر + شراء بنفس آلية buy_now.php
+    function initBarPackageSection(){
+        const sel = document.getElementById('barPackageSelect');
+        const priceEl = document.getElementById('barPackagePrice');
+        const buyBtn = document.getElementById('barPackageBuyBtn');
+        if (!sel || !priceEl || !buyBtn) return;
+
+        function fmtPrice(n){
+            try{
+                const v = Number(n || 0);
+                if (!isFinite(v)) return '0 ريال';
+                return v.toLocaleString('ar-SA', { maximumFractionDigits: 2 }) + ' ريال';
+            }catch(e){
+                return (n || '0') + ' ريال';
+            }
+        }
+
+        function sync(){
+            const opt = sel.options[sel.selectedIndex];
+            const p = opt ? (opt.getAttribute('data-price') || '0') : '0';
+            const unavailable = opt && opt.getAttribute('data-is-unavailable') === '1';
+            priceEl.textContent = unavailable ? (fmtPrice(p) + ' - غير متوفر') : fmtPrice(p);
+
+            if (unavailable) {
+                buyBtn.disabled = true;
+                buyBtn.classList.add('unavailable-btn');
+                buyBtn.innerHTML = '<i class="fas fa-circle-xmark"></i> غير متوفر';
+            } else {
+                buyBtn.disabled = false;
+                buyBtn.classList.remove('unavailable-btn');
+                buyBtn.innerHTML = '<i class="fas fa-bag-shopping"></i> شراء السبيكة';
+            }
+        }
+
+        sel.addEventListener('change', sync);
+        sync();
+
+        buyBtn.addEventListener('click', async function(){
+            const productId = sel.value || '';
+            const opt = sel.options[sel.selectedIndex];
+            const unavailable = opt && opt.getAttribute('data-is-unavailable') === '1';
+
+            if (unavailable) {
+                showAlert('هذه الباقة غير متوفرة حالياً', 'error');
+                return;
+            }
+
+            if (!productId) {
+                showAlert('اختر رقم الباقة أولاً', 'error');
+                sel.focus();
+                return;
+            }
+
+            // تحقق من تسجيل الدخول قبل الانتقال للدفع
+            const authed = await window.requireAuth();
+            if (!authed) return;
+
+            this.disabled = true;
+            const original = this.innerHTML;
+            this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري التحويل...';
+
+            try{
+                await buyNow(productId);
+            }catch(err){
+                console.error(err);
+                showAlert(err.message || 'حدث خطأ أثناء عملية الشراء', 'error');
+                this.disabled = false;
+                this.innerHTML = original;
+            }
+        });
+    }
+
+    // ✅ Wishlist (localStorage)
+    function initWishlist() {
+        const WISHLIST_KEY = 'wishlist_products';
+
+        function loadWishlist() {
+            try { return JSON.parse(localStorage.getItem(WISHLIST_KEY) || '[]'); }
+            catch (e) { return []; }
+        }
+        function saveWishlist(list) {
+            localStorage.setItem(WISHLIST_KEY, JSON.stringify(list));
+        }
+        function syncButtons() {
+            const list = loadWishlist();
+            document.querySelectorAll('.wish-mini').forEach(btn => {
+                const id = btn.getAttribute('data-product-id');
+                const icon = btn.querySelector('i');
+                const on = list.includes(id);
+                btn.classList.toggle('active', on);
+                icon.classList.toggle('fas', on);
+                icon.classList.toggle('far', !on);
+            });
+        }
+
+        document.querySelectorAll('.wish-mini').forEach(btn => {
+            btn.addEventListener('click', function(e){
+                e.stopPropagation();
+                const id = this.getAttribute('data-product-id');
+                let list = loadWishlist();
+
+                if (list.includes(id)) {
+                    list = list.filter(x => x !== id);
+                    saveWishlist(list);
+                    syncButtons();
+                    showAlert('تمت الإزالة من المفضلة', 'info');
+                } else {
+                    list.push(id);
+                    saveWishlist(list);
+                    syncButtons();
+                    showAlert('تمت الإضافة إلى المفضلة', 'success');
+                }
+            });
+        });
+
+        syncButtons();
+    }
+
+    // ✅ Review form
+    function initReviewForm() {
+        const saveReviewBtn = document.getElementById('savePrivateReviewBtn');
+        if (!saveReviewBtn) return;
+
+        saveReviewBtn.addEventListener('click', function() {
+            const comment = (document.getElementById('revComment').value || '').trim();
+            const rating = document.getElementById('revRating').value;
+
+            if (!comment) {
+                showAlert('يرجى كتابة تعليق', 'error');
+                return;
+            }
+
+            this.disabled = true;
+            const originalText = this.textContent;
+            this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري الحفظ...';
+
+            fetch('add_private_review.json', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                credentials: 'same-origin',
+                body: `comment=${encodeURIComponent(comment)}&rating=${rating}`
+            })
+            .then(r => r.json())
+            .then(data => {
+                if (data.success) {
+                    showAlert('تم حفظ تعليقك بنجاح', 'success');
+                    document.getElementById('revComment').value = '';
+                    document.getElementById('revRating').value = '5';
+
+                    const reviewsSlider = document.getElementById('reviewsSlider');
+                    const newCard = document.createElement('div');
+                    newCard.className = 'review';
+                    newCard.innerHTML = `
+                        <div class="r-head">
+                            <div class="avatar">${(data.review.customer_name || '').charAt(0)}</div>
+                            <div>
+                                <div class="r-name">${data.review.customer_name}</div>
+                                <div class="stars">${'★'.repeat(data.review.rating)}${'☆'.repeat(5 - data.review.rating)}</div>
+                            </div>
+                        </div>
+                        <div class="r-text">${data.review.comment}</div>
+                    `;
+                    reviewsSlider.insertBefore(newCard, reviewsSlider.firstChild);
+                } else {
+                    showAlert(data.message || 'حدث خطأ أثناء ارسال', 'error');
+                }
+            })
+            .catch(err => {
+                console.error(err);
+                showAlert('حدث خطأ في الاتصال بالخادم', 'error');
+            })
+            .finally(() => {
+                this.disabled = false;
+                this.textContent = originalText;
+            });
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', function(){
+        initBuyNowButtons();
+        initWishlist();
+        initReviewForm();
+        initProductsSwipeOneStep();
+        initBarPackageSection(); // ✅ جديد
+    });
+</script>
+
+<!-- ===== AUTH MODAL ===== -->
+<div id="authModal" class="auth-modal-overlay">
+    <div class="auth-modal-sheet">
+
+        <!-- زر الإغلاق -->
+        <button class="auth-modal-close" id="authModalClose" aria-label="إغلاق">
+            <i class="fas fa-xmark"></i>
+        </button>
+
+        <!-- رأس -->
+        <div class="auth-modal-hero">
+            <div class="auth-modal-title">مرحباً بك 👋</div>
+            <div class="auth-modal-sub">سجّل دخولك لإتمام عملية الشراء</div>
+        </div>
+
+        <!-- الفورم -->
+        <div class="auth-modal-body">
+            <div id="authModalMsg" class="auth-modal-msg" style="display:none"></div>
+
+            <form id="authModalForm" class="auth-modal-form" novalidate>
+                <div>
+                    <label class="auth-label" for="authModalEmail">البريد الإلكتروني</label>
+                    <input
+                        type="email"
+                        id="authModalEmail"
+                        name="email"
+                        class="auth-field"
+                        required
+                        autocomplete="email"
+                        placeholder="name@example.com"
+                    >
+                </div>
+                <button type="submit" class="auth-btn-primary" id="authModalSubmit">
+                    <i class="fas fa-arrow-right-to-bracket"></i>
+                    متابعة
+                </button>
+                <div class="auth-note">
+                    إذا كان البريد مسجلاً سيتم الدخول — أو إنشاء حساب جديد إن لم يكن موجوداً.
+                </div>
+            </form>
+
+            <div class="auth-divider"><span>أو</span></div>
+
+            <button class="auth-btn-google" id="authModalGoogle">
+                <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" width="20" height="20" alt="Google">
+                المتابعة عبر Google
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<style>
+.auth-modal-overlay{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:9000;
+    background:rgba(14,15,18,.55);
+    backdrop-filter:blur(6px);
+    align-items:flex-end;
+    justify-content:center;
+}
+.auth-modal-overlay.open{ display:flex; }
+
+.auth-modal-sheet{
+    width:min(100%,560px);
+    background:#FFFDF8;
+    border-radius:28px 28px 0 0;
+    padding:24px 18px calc(28px + env(safe-area-inset-bottom));
+    position:relative;
+    animation: sheetUp .28s cubic-bezier(.22,1,.36,1);
+}
+@keyframes sheetUp{
+    from{ transform:translateY(100%); }
+    to{   transform:translateY(0);    }
+}
+
+.auth-modal-close{
+    position:absolute;
+    top:14px; left:14px;
+    width:38px; height:38px;
+    border-radius:50%;
+    border:1px solid rgba(15,18,22,.10);
+    background:rgba(250,246,236,.95);
+    display:flex; align-items:center; justify-content:center;
+    cursor:pointer;
+    font-size:16px;
+    color:#0E0F12;
+}
+
+.auth-modal-hero{
+    text-align:center;
+    margin-bottom:20px;
+    padding-top:6px;
+}
+.auth-modal-title{ font-weight:900; font-size:20px; }
+.auth-modal-sub{ color:#6B6F77; font-weight:700; font-size:13px; margin-top:6px; }
+
+.auth-modal-body{ display:flex; flex-direction:column; gap:12px; }
+
+.auth-modal-msg{
+    padding:10px 12px;
+    border-radius:14px;
+    font-weight:900;
+    font-size:13px;
+    border:1px solid rgba(239,68,68,.22);
+    background:rgba(239,68,68,.08);
+    color:#EF4444;
+}
+.auth-modal-msg.ok{
+    border-color:rgba(34,197,94,.22);
+    background:rgba(34,197,94,.08);
+    color:#16a34a;
+}
+
+.auth-modal-form{ display:flex; flex-direction:column; gap:10px; }
+
+.auth-label{
+    display:block;
+    font-weight:900;
+    color:#6B6F77;
+    font-size:13px;
+    margin-bottom:6px;
+}
+.auth-field{
+    width:100%;
+    padding:12px;
+    border-radius:16px;
+    border:1px solid rgba(15,18,22,.10);
+    background:rgba(250,246,236,.75);
+    font-family:'Tajawal',sans-serif;
+    font-size:14px;
+    font-weight:900;
+    color:#0E0F12;
+    outline:none;
+}
+.auth-field:focus{
+    border-color:rgba(212,175,55,.45);
+    box-shadow:0 0 0 4px rgba(212,175,55,.14);
+    background:#fff;
+}
+
+.auth-btn-primary{
+    border:0;
+    cursor:pointer;
+    padding:13px;
+    border-radius:16px;
+    background:linear-gradient(135deg,#F3D77A 0%,#D4AF37 45%,#B7892C 100%);
+    color:#2A2008;
+    font-weight:1000;
+    font-family:'Tajawal',sans-serif;
+    font-size:15px;
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    box-shadow:0 10px 24px rgba(212,175,55,.22);
+}
+.auth-btn-primary:disabled{ opacity:.65; pointer-events:none; }
+
+.auth-note{
+    text-align:center;
+    color:#6B6F77;
+    font-size:12px;
+    font-weight:900;
+    line-height:1.7;
+}
+
+.auth-divider{
+    display:flex; align-items:center; gap:10px;
+    color:#6B6F77; font-size:12px; font-weight:900;
+}
+.auth-divider::before,.auth-divider::after{
+    content:''; flex:1;
+    height:1px; background:rgba(15,18,22,.10);
+}
+
+.auth-btn-google{
+    border:1px solid rgba(15,18,22,.10);
+    background:rgba(250,246,236,.95);
+    border-radius:16px;
+    cursor:pointer;
+    padding:12px;
+    font-weight:1000;
+    font-family:'Tajawal',sans-serif;
+    font-size:14px;
+    color:#0E0F12;
+    display:flex; align-items:center; justify-content:center; gap:10px;
+}
+</style>
+
+<script type="module">
+import { getAuth, signInWithEmailLink, sendSignInLinkToEmail,
+         GoogleAuthProvider, signInWithPopup, isSignInWithEmailLink }
+    from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js';
+
+// نفس instance اللي سوّيناه في الـ head — getAuth() يرجع نفسه
+const auth = getAuth();
+
+function closeModal() {
+    document.getElementById('authModal').classList.remove('open');
+    document.body.style.overflow = '';
+}
+
+function showModalMsg(txt, ok=false) {
+    const el = document.getElementById('authModalMsg');
+    el.textContent = txt;
+    el.className = 'auth-modal-msg' + (ok ? ' ok' : '');
+    el.style.display = 'block';
+}
+
+function setBtn(loading) {
+    const btn = document.getElementById('authModalSubmit');
+    btn.disabled = loading;
+    btn.innerHTML = loading
+        ? '<i class="fas fa-spinner fa-spin"></i> جاري الإرسال...'
+        : '<i class="fas fa-arrow-right-to-bracket"></i> متابعة';
+}
+
+// إغلاق بالضغط على X أو خارج الشيت
+document.getElementById('authModalClose').addEventListener('click', () => {
+    closeModal();
+    if (window._authModalResolve) { window._authModalResolve(false); window._authModalResolve = null; }
+});
+document.getElementById('authModal').addEventListener('click', function(e) {
+    if (e.target === this) {
+        closeModal();
+        if (window._authModalResolve) { window._authModalResolve(false); window._authModalResolve = null; }
+    }
+});
+
+// ✅ Email link (passwordless)
+document.getElementById('authModalForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const email = document.getElementById('authModalEmail').value.trim();
+    if (!email) { showModalMsg('أدخل البريد الإلكتروني'); return; }
+
+    setBtn(true);
+    try {
+        await sendSignInLinkToEmail(auth, email, {
+            url: window.location.href,
+            handleCodeInApp: true
+        });
+        localStorage.setItem('emailForSignIn', email);
+        showModalMsg('تم إرسال رابط الدخول — تحقق من بريدك ✉️', true);
+    } catch(err) {
+        showModalMsg(err.message || 'حدث خطأ، حاول مجدداً');
+    } finally {
+        setBtn(false);
+    }
+});
+
+// ✅ Google
+document.getElementById('authModalGoogle').addEventListener('click', async function() {
+    try {
+        await signInWithPopup(auth, new GoogleAuthProvider());
+        closeModal();
+        if (window._authModalResolve) { window._authModalResolve(true); window._authModalResolve = null; }
+    } catch(err) {
+        showModalMsg(err.message || 'فشل تسجيل الدخول بـ Google');
+    }
+});
+
+// ✅ استكمال email link عند العودة للصفحة
+if (isSignInWithEmailLink(auth, window.location.href)) {
+    let email = localStorage.getItem('emailForSignIn');
+    if (!email) email = prompt('أدخل بريدك الإلكتروني للتأكيد:');
+    if (email) {
+        const { signInWithEmailLink } = await import('https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js');
+        signInWithEmailLink(auth, email, window.location.href)
+            .then(() => { localStorage.removeItem('emailForSignIn'); })
+            .catch(console.error);
+    }
+}
+</script>
+
+<script src="/icons.js"></script>
+</body>
+
+</html>

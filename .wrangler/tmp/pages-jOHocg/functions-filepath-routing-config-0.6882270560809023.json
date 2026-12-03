@@ -1,0 +1,21 @@
+{
+  "routes": [
+    {
+      "routePath": "/api/orders",
+      "mountPath": "/api",
+      "method": "OPTIONS",
+      "module": [
+        "api/orders.ts:onRequestOptions"
+      ]
+    },
+    {
+      "routePath": "/api/orders",
+      "mountPath": "/api",
+      "method": "POST",
+      "module": [
+        "api/orders.ts:onRequestPost"
+      ]
+    }
+  ],
+  "baseURL": "/"
+}

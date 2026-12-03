@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تسجيل الدخول — مؤسسة محمد زائد علي الزهراني للذهب</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+
+<style>
+    :root{
+        --gold:#D4AF37;
+        --gold2:#B7892C;
+        --gold3:#F3D77A;
+
+        --ink:#0E0F12;
+        --muted:#6B6F77;
+        --line:rgba(15,18,22,.10);
+
+        --bg:#FFFDF8;
+        --surface:#FFFFFF;
+        --soft:#FAF6EC;
+        --soft2:#F3EEE1;
+
+        --shadow: 0 18px 55px rgba(15,18,22,.10);
+        --shadow2: 0 10px 25px rgba(15,18,22,.08);
+
+        --grad: linear-gradient(135deg, var(--gold3) 0%, var(--gold) 45%, var(--gold2) 100%);
+        --gradSoft: linear-gradient(180deg, rgba(212,175,55,.14), rgba(212,175,55,0));
+
+        --radius: 18px;
+        --radius2: 24px;
+
+        --ok:#22C55E;
+        --warn:#F59E0B;
+        --bad:#EF4444;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{
+        font-family:'Tajawal',sans-serif;
+        background:
+            radial-gradient(700px 280px at 80% -40px, rgba(212,175,55,.18), transparent 60%),
+            radial-gradient(650px 260px at 10% 0px, rgba(183,137,44,.12), transparent 60%),
+            linear-gradient(180deg, var(--bg) 0%, #FFFFFF 50%, var(--bg) 100%);
+        color:var(--ink);
+        -webkit-font-smoothing:antialiased;
+        -moz-osx-font-smoothing:grayscale;
+        overflow-x:hidden;
+        min-height:100vh;
+    }
+
+    .app-shell{
+        max-width: 560px;
+        margin: 0 auto;
+        min-height: 100vh;
+        position: relative;
+        padding-bottom: 92px;
+    }
+
+    .appbar{
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: calc(12px + env(safe-area-inset-top)) 14px 12px;
+        background: rgba(255,255,255,.72);
+        backdrop-filter: blur(18px);
+        border-bottom: 1px solid var(--line);
+    }
+    .appbar-row{
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        gap: 12px;
+    }
+    .brand{
+        display:flex;
+        align-items:center;
+        gap: 12px;
+        min-width:0;
+    }
+    .brand-logo{
+        width: 44px;
+        height: 44px;
+        border-radius: 16px;
+        background: var(--soft);
+        border: 1px solid rgba(212,175,55,.22);
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        box-shadow: var(--shadow2);
+        overflow:hidden;
+    }
+    .brand-logo img{
+        width: 85%;
+        height: 85%;
+        object-fit: contain;
+        filter: drop-shadow(0 6px 12px rgba(15,18,22,.12));
+    }
+    .brand-txt{
+        min-width:0;
+        display:flex;
+        flex-direction:column;
+        gap: 2px;
+    }
+    .brand-name{
+        font-weight: 900;
+        font-size: 16px;
+        letter-spacing:.2px;
+        white-space:nowrap;
+        overflow:hidden;
+        text-overflow:ellipsis;
+    }
+    .brand-sub{
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--muted);
+        white-space:nowrap;
+        overflow:hidden;
+        text-overflow:ellipsis;
+    }
+
+    .actions{
+        display:flex;
+        align-items:center;
+        gap: 10px;
+    }
+    .icon-btn{
+        width: 44px;
+        height: 44px;
+        border-radius: 16px;
+        border: 1px solid var(--line);
+        background: rgba(250,246,236,.9);
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        color: var(--ink);
+        cursor:pointer;
+        box-shadow: 0 8px 18px rgba(15,18,22,.06);
+        transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+        text-decoration:none;
+    }
+    .icon-btn:hover{ transform: translateY(-1px); border-color: rgba(212,175,55,.35); box-shadow: 0 14px 28px rgba(15,18,22,.10); }
+    .icon-btn i{ font-size: 18px; }
+
+    .section{ margin: 16px 14px 0; }
+    .card{
+        background: rgba(255,255,255,.92);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        box-shadow: 0 14px 32px rgba(15,18,22,.08);
+        padding: 14px;
+        overflow:hidden;
+        position: relative;
+    }
+
+    .hero-auth{
+        margin: 12px 14px 0;
+        border-radius: var(--radius2);
+        overflow:hidden;
+        border: 1px solid rgba(212,175,55,.18);
+        box-shadow: var(--shadow);
+        background:
+            radial-gradient(520px 220px at 80% 20%, rgba(212,175,55,.20), transparent 60%),
+            linear-gradient(135deg, #FFFFFF 0%, var(--soft) 55%, #FFFFFF 100%);
+        padding: 16px;
+    }
+    .hero-top{
+        display:flex;
+        align-items:flex-start;
+        justify-content:space-between;
+        gap: 12px;
+    }
+    .hero-title{
+        font-weight: 1000;
+        font-size: 18px;
+        line-height: 1.35;
+    }
+    .hero-sub{
+        margin-top: 6px;
+        color: var(--muted);
+        font-weight: 800;
+        line-height: 1.75;
+        font-size: 13px;
+    }
+    .hero-badges{
+        display:flex;
+        gap: 8px;
+        flex-wrap:wrap;
+        margin-top: 12px;
+    }
+    .badge{
+        display:inline-flex;
+        align-items:center;
+        gap: 8px;
+        padding: 9px 10px;
+        border-radius: 999px;
+        background: rgba(212,175,55,.10);
+        border: 1px solid rgba(212,175,55,.18);
+        color:#2A2008;
+        font-weight: 900;
+        font-size: 12px;
+    }
+    .badge i{ color: var(--gold2); }
+
+    .steps{
+        margin-top: 12px;
+        padding: 12px;
+        border-radius: 18px;
+        background: rgba(250,246,236,.75);
+        border: 1px solid rgba(15,18,22,.08);
+    }
+    .steps-row{
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+    .steps-row .t{
+        display:flex;
+        align-items:center;
+        gap: 10px;
+        font-weight: 900;
+        color: var(--ink);
+        font-size: 13px;
+    }
+    .steps-row .t i{ color: var(--gold2); }
+    .steps-row .mini{
+        color: var(--muted);
+        font-weight: 900;
+        font-size: 12px;
+        white-space:nowrap;
+    }
+    .dots{
+        display:flex;
+        align-items:center;
+        gap: 10px;
+    }
+    .dot{
+        width: 12px; height: 12px;
+        border-radius: 50%;
+        background: rgba(15,18,22,.08);
+        border: 1px solid rgba(15,18,22,.10);
+    }
+    .dot.done{ background: rgba(34,197,94,.95); border-color: rgba(34,197,94,.95); }
+    .dot.active{ background: var(--grad); border-color: rgba(212,175,55,.28); }
+    .line{
+        flex:1;
+        height: 2px;
+        border-radius: 2px;
+        background: rgba(15,18,22,.10);
+        position: relative;
+        overflow:hidden;
+    }
+    .line:after{
+        content:"";
+        position:absolute;
+        inset:0;
+        background: var(--grad);
+        transform: scaleX(0);
+        transform-origin:right;
+        transition: transform .35s ease;
+    }
+    .line.filled:after{ transform: scaleX(1); }
+
+    .msg{
+        padding: 12px 12px;
+        border-radius: 18px;
+        border: 1px solid rgba(15,18,22,.08);
+        font-weight: 900;
+        line-height: 1.7;
+        display:flex;
+        gap: 10px;
+        align-items:flex-start;
+        margin-bottom: 12px;
+        background: rgba(255,255,255,.85);
+    }
+    .msg i{ margin-top: 2px; color: var(--gold2); }
+    .msg.err{
+        border-color: rgba(239,68,68,.22);
+        background: rgba(239,68,68,.08);
+    }
+    .msg.err i{ color: #EF4444; }
+    .msg.ok{
+        border-color: rgba(34,197,94,.22);
+        background: rgba(34,197,94,.08);
+    }
+    .msg.ok i{ color: #22C55E; }
+
+    .form-title{
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+    .form-title h2{
+        font-size: 15px;
+        font-weight: 1000;
+        margin:0;
+    }
+    .pill{
+        display:inline-flex;
+        align-items:center;
+        gap: 8px;
+        padding: 8px 10px;
+        border-radius: 999px;
+        background: rgba(250,246,236,.95);
+        border: 1px solid rgba(15,18,22,.08);
+        color: var(--muted);
+        font-weight: 900;
+        font-size: 12px;
+        white-space:nowrap;
+    }
+    .pill i{ color: var(--gold2); }
+
+    .form-col{ display:flex; flex-direction:column; gap: 10px; }
+    .label{
+        font-weight: 900;
+        color: var(--muted);
+        font-size: 13px;
+        margin-bottom: 6px;
+        display:block;
+    }
+    .field{
+        width: 100%;
+        padding: 12px 12px;
+        border-radius: 18px;
+        border: 1px solid rgba(15,18,22,.10);
+        background: rgba(250,246,236,.75);
+        outline: none;
+        font-weight: 900;
+        color: var(--ink);
+        font-family:'Tajawal',sans-serif;
+        font-size: 14px;
+    }
+    .field:focus{
+        border-color: rgba(212,175,55,.45);
+        box-shadow: 0 0 0 4px rgba(212,175,55,.14);
+        background: rgba(255,255,255,.92);
+    }
+
+    .btn-primary{
+        border:0;
+        cursor:pointer;
+        padding: 12px 12px;
+        border-radius: 18px;
+        background: var(--grad);
+        color:#2A2008;
+        font-weight: 1000;
+        box-shadow: 0 14px 28px rgba(212,175,55,.18);
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        gap: 10px;
+        transition: transform .18s ease, box-shadow .18s ease, opacity .18s ease;
+        font-family:'Tajawal',sans-serif;
+        font-size: 14px;
+    }
+    .btn-primary:hover{ transform: translateY(-1px); box-shadow: 0 18px 34px rgba(212,175,55,.24); }
+    .btn-primary.loading{ opacity:.75; pointer-events:none; }
+
+    .btn-ghost{
+        border: 1px solid rgba(15,18,22,.10);
+        background: rgba(250,246,236,.95);
+        border-radius: 18px;
+        cursor:pointer;
+        padding: 12px 12px;
+        font-weight: 1000;
+        color: var(--ink);
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        gap: 10px;
+        text-decoration:none;
+        transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+        font-family:'Tajawal',sans-serif;
+        font-size: 14px;
+    }
+    .btn-ghost:hover{ transform: translateY(-1px); border-color: rgba(212,175,55,.25); box-shadow: 0 10px 22px rgba(15,18,22,.06); }
+
+    .note{
+        text-align:center;
+        color: var(--muted);
+        font-weight: 900;
+        font-size: 12px;
+        line-height: 1.7;
+        margin-top: 8px;
+    }
+    .email-chip{
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        gap: 8px;
+        padding: 10px 12px;
+        border-radius: 18px;
+        background: rgba(212,175,55,.08);
+        border: 1px solid rgba(212,175,55,.18);
+        color:#2A2008;
+        font-weight: 1000;
+        margin-bottom: 10px;
+    }
+    .email-chip i{ color: var(--gold2); }
+
+    .footer{
+        margin: 18px 14px 0;
+        padding: 16px 14px 18px;
+        border-radius: 28px;
+        background: rgba(255,255,255,.92);
+        border: 1px solid var(--line);
+        box-shadow: var(--shadow2);
+        text-align:center;
+    }
+    .footer .muted{
+        color: var(--muted);
+        font-weight: 900;
+        line-height: 1.8;
+        font-size: 12px;
+    }
+    .copyright{
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-weight: 900;
+        font-size: 12px;
+    }
+
+    .bottom-nav{
+        position: fixed;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: calc(10px + env(safe-area-inset-bottom));
+        width: min(calc(100% - 18px), 560px);
+        height: 70px;
+        border-radius: 999px;
+        background: rgba(255,255,255,.82);
+        backdrop-filter: blur(18px);
+        border: 1px solid rgba(15,18,22,.10);
+        box-shadow: 0 18px 45px rgba(15,18,22,.14);
+        z-index: 1200;
+        padding: 8px;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        gap: 8px;
+    }
+    .nav-item{
+        flex:1;
+        height: 54px;
+        border-radius: 999px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        gap: 10px;
+        text-decoration:none;
+        font-weight: 1000;
+        color: var(--muted);
+        border: 1px solid transparent;
+        transition: transform .18s ease, background .18s ease, color .18s ease, border-color .18s ease;
+        font-size: 13px;
+    }
+    .nav-item i{ font-size: 18px; }
+    .nav-item.active{
+        color:#2A2008;
+        background: rgba(212,175,55,.16);
+        border-color: rgba(212,175,55,.22);
+    }
+    .nav-item:hover{ transform: translateY(-1px); }
+
+    .alert-message{
+        position: fixed;
+        top: calc(12px + env(safe-area-inset-top));
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 12px 14px;
+        border-radius: 18px;
+        z-index: 3000;
+        font-weight: 1000;
+        box-shadow: 0 22px 55px rgba(15,18,22,.18);
+        border: 1px solid rgba(255,255,255,.55);
+        background: rgba(255,255,255,.92);
+        backdrop-filter: blur(14px);
+        min-width: min(92vw, 520px);
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        gap: 10px;
+        opacity: 0;
+        visibility: hidden;
+        transition: .25s ease;
+    }
+    .alert-message.show{ opacity: 1; visibility: visible; }
+
+</style>
+</head>
+
+<body>
+<div class="app-shell">
+
+    <!-- ✅ App Bar -->
+    <header class="appbar">
+        <div class="appbar-row">
+            <div class="brand">
+                <div class="brand-logo">
+                    <img src="uploads/logos.png" alt="شعار مؤسسة محمد زائد علي الزهراني للذهب">
+                </div>
+                <div class="brand-txt">
+                    <div class="brand-name">مؤسسة محمد زائد علي الزهراني للذهب</div>
+                    <div class="brand-sub">تسجيل دخول آمن وسريع</div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <a class="icon-btn" href="index.html" title="الرجوع للرئيسية">
+                    <i class="fas fa-house"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ✅ Intro / Hero -->
+    <section class="hero-auth">
+        <div class="hero-top">
+            <div style="min-width:0">
+                <div class="hero-title">مرحباً بك 👋</div>
+                <div class="hero-sub">
+                    سجّل دخولك عبر البريد الإلكتروني فقط. إذا كان البريد مسجلاً سيتم الدخول مباشرةً،
+                    وإن كان جديداً سنطلب بيانات بسيطة لإنشاء حسابك خلال ثوانٍ.
+                </div>
+            </div>
+        </div>
+
+        
+
+                <div class="steps" aria-hidden="true">
+            <div class="steps-row">
+                <div class="t"><i class="fas fa-route"></i> مسار الدخول</div>
+                <div class="mini">
+                    البريد الإلكتروني                </div>
+            </div>
+
+            <div class="dots">
+                <div class="dot done"></div>
+                <div class="line "></div>
+                <div class="dot "></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Form Card -->
+    <section class="section">
+        <div class="card">
+
+            <div class="form-title">
+                <h2>أدخل بريدك الإلكتروني للمتابعة</h2>
+                <span class="pill">
+                    <i class="fas fa-layer-group"></i>
+                    الخطوة 1 من 2                </span>
+            </div>
+
+            
+            
+                            <form id="emailForm" class="form-col" novalidate>
+                    <div>
+                        <label class="label" for="email">البريد الإلكتروني</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            class="field"
+                            required
+                            autocomplete="email"
+                            placeholder="مثال: name@example.com"
+                            value=""
+                        >
+                    </div>
+
+                    <button type="submit" class="btn-primary" id="continueBtn">
+                        <i class="fas fa-arrow-right-to-bracket"></i>
+                        متابعة
+                    </button>
+
+                    <div class="note">
+                        سيتم تسجيل الدخول تلقائياً إذا كان البريد مسجلاً — أو إنشاء حساب جديد إن لم يكن موجوداً.
+                    </div>
+                </form>
+
+            
+        </div>
+    </section>
+
+    <!-- ✅ Footer -->
+    <footer class="footer">
+        
+        <div class="copyright">
+            © 2026 مؤسسة محمد زائد علي الزهراني للذهب — جميع الحقوق محفوظة.
+        </div>
+    </footer>
+
+</div>
+
+<!-- ✅ Bottom Nav -->
+<nav class="bottom-nav" role="navigation" aria-label="القائمة السفلية">
+    <a href="index.html" class="nav-item">
+        <i class="fas fa-house"></i>
+        <span>الرئيسية</span>
+    </a>
+    <a href="login.html" class="nav-item active">
+        <i class="fas fa-user"></i>
+        <span>حسابي</span>
+    </a>
+</nav>
+
+<div class="alert-message" id="alertBox"></div>
+
+<script>
+    // ✅ Alert صغير بنفس ستايل صفحاتك
+    function showAlert(message, type='info'){
+        const el = document.getElementById('alertBox');
+        if(!el) return;
+
+        let icon = 'fa-circle-info';
+        let border = 'rgba(15,18,22,.10)';
+        let color = 'var(--gold2)';
+
+        if(type==='success'){ icon='fa-circle-check'; border='rgba(34,197,94,.25)'; color='#22C55E'; }
+        if(type==='error'){ icon='fa-triangle-exclamation'; border='rgba(239,68,68,.25)'; color='#EF4444'; }
+
+        el.style.borderColor = border;
+        el.innerHTML = `<i class="fas ${icon}" style="color:${color}"></i><span>${message}</span>`;
+        el.classList.add('show');
+
+        clearTimeout(window.__alertTimer);
+        window.__alertTimer = setTimeout(()=> el.classList.remove('show'), 2400);
+    }
+
+    function setLoading(btn, on=true){
+        if(!btn) return;
+        btn.classList.toggle('loading', on);
+        if(on){
+            btn.dataset.original = btn.innerHTML;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري المتابعة...';
+        }else{
+            btn.innerHTML = btn.dataset.original || btn.innerHTML;
+        }
+    }
+
+    const emailForm = document.getElementById('emailForm');
+    if(emailForm){
+        emailForm.addEventListener('submit', ()=>{
+            setLoading(document.getElementById('continueBtn'), true);
+        });
+    }
+
+    const detailsForm = document.getElementById('detailsForm');
+    if(detailsForm){
+        detailsForm.addEventListener('submit', ()=>{
+            setLoading(document.getElementById('createBtn'), true);
+        });
+    }
+
+    // (اختياري) رسائل لطيفة عند وجود أخطاء/نجاح من السيرفر
+    </script>
+
+<script src="/icons.js"></script>
+</body>
+
+</html>

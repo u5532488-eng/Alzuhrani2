@@ -1,0 +1,9 @@
+name = "zahrani-gold"
+pages_build_output_dir = "dist"
+compatibility_date = "2024-01-01"
+
+# متغيرات البيئة — ضعها في Cloudflare Dashboard أو هنا للتطوير
+# انتبه: لا تضع التوكن في git — استخدم Dashboard > Settings > Environment Variables
+[vars]
+# TELEGRAM_BOT_TOKEN = "..."   # ← ضعه في Dashboard مش هنا
+# TELEGRAM_CHAT_ID   = "..."   # ← ضعه في Dashboard مش هنا
